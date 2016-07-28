@@ -23,6 +23,6 @@ Now run FastQC for each FASTQ file independently as follows:
 
 The output of FastQC is a zip archive containing an HTML document, which is subdivided into sections describing the specific metrics that were analyzed. There is a bunch of information on how to interpret its results at [FastQC documentation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/). 
 
-You can retrieve this html file using:
+You can retrieve this html file by using:
 
     scp -r username@milou.uppmax.uu.se:~/results/0_rawdata_QC/*html .
