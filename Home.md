@@ -4,9 +4,9 @@ This is the pipeline that I have been using to pre-process and analyze RNA-Seq d
 
 ### Pipeline Overview
 
-1. Get your RNA-Seq data
+1. [Get your RNA-Seq data](https://github.com/biomendi/Pipeline/wiki/Get-your-RNA-Seq-Data)
 
-2. Quality control (**FastQC**)
+2. [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control) (**FastQC**)
 
 3. rRNA removal (**SortMeRNA**)
 
