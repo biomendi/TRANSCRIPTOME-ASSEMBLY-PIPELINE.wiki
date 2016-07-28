@@ -14,4 +14,4 @@ Inside it, make a folder for your input files:
 
 FastQC must be run for each FASTQ file independently as follows:
 
-    fastqc -o ~/results/rawdata_QC -t 16 --noextract ~/rawdata/intestine_1.fq.gz
+    fastqc -o /results/rawdata_QC -t 16 --noextract /rawdata/intestine_1.fq.gz
