@@ -1,4 +1,4 @@
-Typically, wet-lab protocols to extract mRNA include an rRNA removal step. This step is not fully sensitive and some rRNA carryover is to be expected, though. The rRNA can be filtered using:
+Typically, wet-lab protocols to extract mRNA include an rRNA removal step. This step is not fully sensitive and some rRNA carryover is to be expected, though. So, rRNA must be filtered.
 
 * Software needed: [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/)
 
