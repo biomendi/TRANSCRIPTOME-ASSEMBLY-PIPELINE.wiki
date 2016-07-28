@@ -2,4 +2,4 @@ Typically, wet-lab protocols to extract mRNA include an rRNA removal step. This 
 
 * Software needed: [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/)
 
-In my case, as this program is not installed on UPPMAX, I downloaded it and installed within a new directory that I called "src" (in this folder I will store all programs that are not already installed on UPPMAX). Please follow the SortMeRNA [installation manual](http://bioinfo.lifl.fr/RNA/sortmerna/code/SortMeRNA-user-manual-v2.1.pdf)
+In my case, as this program is not installed on UPPMAX, I downloaded it and installed within a new directory that I called "src" (in this folder I will store all programs that are not already installed on UPPMAX). Please follow the SortMeRNA [installation manual](http://bioinfo.lifl.fr/RNA/sortmerna/code/SortMeRNA-user-manual-v2.1.pdf).
