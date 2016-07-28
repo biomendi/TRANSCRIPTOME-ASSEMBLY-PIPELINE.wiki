@@ -17,4 +17,4 @@ Create a new folder in your home directory and store your data in it:
      mkdir ~/rawdata
      cp /path/to/your/data/* /rawdata
 
-In my case, I'll be working on UPPMAX (swedish national supercomputer). On UPPMAX some programs are already [available as modules](http://www.uppmax.uu.se/resources/software/installed-software/). I will assume that you are also using a computer with 16 CPUS.
+In my case, I'll be working on UPPMAX (swedish national supercomputer). On UPPMAX some programs are already [available as modules](http://www.uppmax.uu.se/resources/software/installed-software/). I will assume that you are also using a computer with 16 CPUS. Please take this into account when reading this manual.
