@@ -2,6 +2,16 @@ After receiving the RNA-seq FASTQ files from the sequencing facility, it is esse
 
 - Software needed: [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
 
+First, make a project folder in your home directory:
+
+    mkdir ~/project
+    cd project
+
+Inside it, make a folder for your input files:
+
+    mkdir rawdata_QC
+    cd rawdata_QC
+
 FastQC must be run for each FASTQ file independently as follows:
 
-    fastqc -o /your/output/folder -t  16 --noextract intestine_1.fq.gz intestine_1.fq.gz
+    fastqc -o /your/output/folder -t 16 --noextract intestine_1.fq.gz intestine_2.fq.gz
