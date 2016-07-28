@@ -1,1 +1,13 @@
-Raw data received should be provided by your sequencing facility. In this pipeline, tool command lines are exemplified using six paired-end (PE) FASTQ files, named: intestine_1.fq.gz, intestine_2.fq.gz, liver_1.fq.gz, liver_2.fq.gz, spleen_1.fq.gz and spleen_2.fq.gz.
+Raw data received should be provided by your sequencing facility. In the following pipeline, tool command lines are exemplified using six paired-end (PE) FASTQ files, named accordingly to which tissue they belong to: 
+
+intestine_1.fq.gz 
+
+intestine_2.fq.gz
+
+liver_1.fq.gz
+
+liver_2.fq.gz
+
+spleen_1.fq.gz
+
+spleen_2.fq.gz.
