@@ -1,0 +1,24 @@
+# **Quick guide to de-novo assemblies**
+
+This is a pipeline that I have been using to pre-process and analyze RNA-Seq data.
+
+## Pipeline Overview
+
+1. Get your RNA-Seq data
+
+2. Quality control (FastQC)
+
+3. rRNA removal (SortMeRNA)
+
+4. Quality trimming & adapter removal (Trimmomatic)
+
+5. Quality control (again) (FastQC)
+
+6. Normalize data (Trinity)
+
+7. Merge data (when you have multiple tissues per sample, if not, go to step 9)
+
+8. Normalize data (again) (Trinity)
+
+9. De-novo assembly (Trinity)
+          
