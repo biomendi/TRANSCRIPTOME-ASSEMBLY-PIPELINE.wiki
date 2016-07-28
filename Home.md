@@ -8,7 +8,7 @@ This is the pipeline that I have been using to pre-process and analyze RNA-Seq d
 
 2. [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control) (**FastQC**)
 
-3. rRNA removal (**SortMeRNA**)
+3. [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal) (**SortMeRNA**)
 
 4. Quality trimming & adapter removal (**Trimmomatic**)
 
