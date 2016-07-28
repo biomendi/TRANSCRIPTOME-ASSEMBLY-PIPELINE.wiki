@@ -1,1 +1,1 @@
-[RNAseq Pipeline Home](https://github.com/biomendi/Pipeline/wiki/RNAseq-Pipeline-Home)
+[RNAseq Pipeline Overview](https://github.com/biomendi/Pipeline/wiki/RNAseq-Pipeline-Home)
