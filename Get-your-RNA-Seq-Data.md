@@ -10,4 +10,8 @@ liver_2.fq.gz
 
 spleen_1.fq.gz
 
-spleen_2.fq.gz.
+spleen_2.fq.gz
+
+Create a new folder in your home directory to store the data
+
+     mkdir ~/rawdata
