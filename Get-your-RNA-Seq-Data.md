@@ -15,4 +15,4 @@ spleen_2.fq.gz
 Create a new folder in your home directory and store your data in it:
 
      mkdir ~/rawdata
-     cp ~/path/to/your/data/* ~/rawdata
+     cp /path/to/your/data/* /rawdata
