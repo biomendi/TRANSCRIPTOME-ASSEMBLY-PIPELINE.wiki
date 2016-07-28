@@ -12,7 +12,7 @@ This is the pipeline that I have been using to pre-process and analyze RNA-Seq d
 
 4. Quality trimming & adapter removal (**Trimmomatic**)
 
-5. Quality control (again) (**FastQC**)
+5. [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control) (again) (**FastQC**)
 
 6. Normalize data (**Trinity**)
 
