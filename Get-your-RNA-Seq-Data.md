@@ -1,6 +1,4 @@
-Raw data received should be provided by your sequencing facility. In my case, I'll be working on UPPMAX (swedish national supercomputer). On UPPMAX some programs are already [available as modules](http://www.uppmax.uu.se/resources/software/installed-software/). I will assume that you are also using a supercomputer with 16 CPUS per node.  
-
-In the following pipeline, tool command lines are exemplified using three paired-end (PE) FASTQ formatted file set, named accordingly to which tissue they belong to: 
+Raw data received should be provided by your sequencing facility. In my case, I'll be working on UPPMAX (swedish national supercomputer). On UPPMAX some programs are already [available as modules](http://www.uppmax.uu.se/resources/software/installed-software/). I will assume that you are also using a supercomputer with 16 CPUS per node. In the following pipeline, tool command lines are exemplified using three paired-end (PE) FASTQ formatted file set, named accordingly to which tissue they belong to: 
 
 intestine_1.fq.gz 
 
