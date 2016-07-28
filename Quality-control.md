@@ -2,7 +2,7 @@ After receiving the RNA-seq FASTQ files from the sequencing facility, it is esse
 
 - Software needed: [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
 
-First, check if FastQC is already installed in your server. In my case I'm working on UPPMAX. Luckily FastQC is available as a module, so I just to load it:
+First, check if FastQC is already installed in your server. Luckily FastQC is available as a module on UPPMAX, so I just to load it:
 
     module load bioinfo-tools
     module load FastQC
