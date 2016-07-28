@@ -1,4 +1,4 @@
-## **Quick guide to de-novo assemblies**
+## **Quick guide to build de-novo assemblies**
 
 This is a pipeline that I have been using to pre-process and analyze RNA-Seq data.
 
