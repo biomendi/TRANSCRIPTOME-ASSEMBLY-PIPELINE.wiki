@@ -15,9 +15,10 @@ Once you got it, create a new folder to store your results:
 
 ### How to run SortMeRNA?
 
-First, index rRNA databases using 'indexdb_rna'
+First, index the 8 rRNA databases using 'indexdb_rna' (*)
 
-    indexdb_rna --ref /home/smontero/src/sortmerna/rRNA_databases/silva-bac-23s-id98.fasta,/home/smontero/src/sortmerna/index/silva-bac-23s-db:\
+    indexdb_rna --ref /home/smontero/src/sortmerna/rRNA_databases/silva-bac-16s-id90.fasta,/home/smontero/src/sortmerna/index/silva-bac-16s-db:\
+    /home/smontero/src/sortmerna/rRNA_databases/silva-bac-23s-id98.fasta,/home/smontero/src/sortmerna/index/silva-bac-23s-db:\
     /home/smontero/src/sortmerna/rRNA_databases/silva-arc-16s-id95.fasta,/home/smontero/src/sortmerna/index/silva-arc-16s-db:\
     /home/smontero/src/sortmerna/rRNA_databases/silva-arc-23s-id98.fasta,/home/smontero/src/sortmerna/index/silva-arc-23s-db:\
     /home/smontero/src/sortmerna/rRNA_databases/silva-euk-18s-id95.fasta,/home/smontero/src/sortmerna/index/silva-euk-18s-db:\
@@ -25,4 +26,31 @@ First, index rRNA databases using 'indexdb_rna'
     /home/smontero/src/sortmerna/rRNA_databases/rfam-5s-database-id98.fasta,/home/smontero/src/sortmerna/index/rfam-5s-db:\
     /home/smontero/src/sortmerna/rRNA_databases/rfam-5.8s-database-id98.fasta,/home/smontero/src/sortmerna/index/rfam-5.8s-db
 
- 
+Then, decompress and merge your reads:
+
+    gunzip /home/smontero/raw_data/*.fq.gz
+    /home/smontero/src/sortmerna/scripts/merge-paired-reads.sh intestine_1.fq intestine_2.fq intestine-interleaved.fq
+
+Now you can filter rRNA from your reads:
+
+    sortmerna --ref /home/smontero/src/sortmerna/rRNA_databases/silva-bac-16s-id90.fasta,/home/smontero/src/sortmerna/index\
+    /silva-bac-16s-db:/home/smontero/src/sortmerna/rRNA_databases/silva-bac-23s-id98.fasta,/home/smontero/src/sortmerna/index\
+    /silva-bac-23s-db:/home/smontero/src/sortmerna/rRNA_databases/silva-arc-16s-id95.fasta,/home/smontero/src/sortmerna/index\
+    /silva-arc-16s-db:/home/smontero/src/sortmerna/rRNA_databases/silva-arc-23s-id98.fasta,/home/smontero/src/sortmerna/index\
+    /silva-arc-23s-db:/home/smontero/src/sortmerna/rRNA_databases/silva-euk-18s-id95.fasta,/home/smontero/src/sortmerna/index\
+    /silva-euk-18s-db:/home/smontero/src/sortmerna/rRNA_databases/silva-euk-28s-id98.fasta,/home/smontero/src/sortmerna/index\
+    /silva-euk-28s:/home/smontero/src/sortmerna/rRNA_databases/rfam-5s-database-id98.fasta,/home/smontero/src/sortmerna/index\
+    /rfam-5s-db:/home/smontero/src/sortmerna/rRNA_databases/rfam-5.8s-database-id98.fasta,/home/smontero/src/sortmerna/index\
+    /rfam-5.8s-db --reads /home/smontero/raw_data/intestine_interleaved.fastq --num_alignments 1 --fastx --aligned intestine_rRNA --other intestine_non_rRNA --log -a 16 -m 64000 --paired_in -v
+
+Finally, you can unmerge your reads again:
+
+    /home/smontero/src/sortmerna/scripts/unmerge-paired-reads.sh intestine-sortmerna.fastq intestine_1.fq intestine-sortmerena_2.fq 
+
+***
+
+(\*) **TRICK!** Create a new folder in your home directory and named it 'bin' (for convenience). Add it to your PATH (variable). Then copy your programs of interest in this folder to quick access them.
+    
+    mkdir ~/bin
+    cp /home/smontero/src/sortmerna/indexdb_rna /home/smontero/bin
+    export PATH=/home/smontero/bin
