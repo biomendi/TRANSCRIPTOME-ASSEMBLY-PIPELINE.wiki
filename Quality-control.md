@@ -31,6 +31,8 @@ You can retrieve locally this .html file by using:
 
 Easy, right? Next step: [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal)
 
+If you have already completed "rRNA removal" and 'Quality trimming & adapter removal", next step is: Normalize data
+
 -------------
 
 **TIP!** You can use SSHFS to mount remote file fystems over SSH. There are several [websites](https://www.digitalocean.com/community/tutorials/how-to-use-sshfs-to-mount-remote-file-systems-over-ssh) explaining how to do it. This allows you to explore remote files on your local computer (very useful!). I use [Fuse for OSX](https://osxfuse.github.io/) on my Macboook Pro. 
