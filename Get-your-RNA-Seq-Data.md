@@ -1,12 +1,20 @@
-Raw data should be provided by your sequencing facility. In the following pipeline, tool command lines are exemplified using A paired-end (PE) FASTQ formatted file set, named accordingly to which tissue they belong to: 
+Raw data should be provided by your sequencing facility. In the following pipeline, tool command lines are exemplified using a paired-end (PE) FASTQ formatted file set, named accordingly to which tissue they belong to: 
 
-intestine_1.fq.gz 
+    intestine_1.fq.gz 
 
-intestine_2.fq.gz
+    intestine_2.fq.gz
 
-Create a new folder in your home directory and store your data in it:
+First, you need to know **where** is your data. In my case, sequencing data was already stored in UPPMAX (Swedish national supercomputer). UPPMAX is actually the remote machine I will use to analyze my RNA-seq data. So that's very convenient for me :-) 
+
+Once you have found your data, login to your remote machine:
+
+    ssh smontero@milou.uppmax.uu.se
+
+Create a new folder in your home directory and store your data in:
 
      mkdir ~/rawdata
      cp /path/to/your/data/* /rawdata
 
-In my case, I'll be working on UPPMAX (swedish national supercomputer). On UPPMAX some programs are already [available as modules](http://www.uppmax.uu.se/resources/software/installed-software/). I will assume that you are also using a computer with 16 CPUS. Please take this into account when reading this manual.
+**Important!** In my case, I used UPPMAX to set-up this pipeline. On UPPMAX some programs are already [available as modules](http://www.uppmax.uu.se/resources/software/installed-software/) and so it is not necessary for me to install them again. You may need to install some programs on your own. Also, UPPMAX 
+
+I will assume that you are also using a computer with 16 CPUS. Please take this into account when reading this manual.
