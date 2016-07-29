@@ -12,8 +12,8 @@ Once you have found your data, login to your remote machine:
 
 Create a new folder in your home directory and store your data in:
 
-     mkdir ~/rawdata
-     cp /path/to/your/data/* /rawdata
+     mkdir /home/smontero/rawdata
+     cp /path/to/your/data/* /home/smontero//rawdata
 
 Easy, right? Next step: [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control)
 
