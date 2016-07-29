@@ -15,6 +15,8 @@ Create a new folder in your home directory and store your data in:
      mkdir ~/rawdata
      cp /path/to/your/data/* /rawdata
 
-**Important!** In my case, I used UPPMAX to set-up this pipeline. On UPPMAX some programs are already [available as modules](http://www.uppmax.uu.se/resources/software/installed-software/) and so it is not necessary for me to install them again. You may need to install some programs on your own. Also, UPPMAX 
+------------------------
 
-I will assume that you are also using a computer with 16 CPUS. Please take this into account when reading this manual.
+**Important!** In my case, I used UPPMAX to set-up this pipeline. On UPPMAX some programs are already [available as modules](http://www.uppmax.uu.se/resources/software/installed-software/) and so it is not necessary for me to install them again. You may need to install some programs on your own machine. Also, UPPMAX has several computing nodes with a number of CPUS. Most times I have used 16 CPUS. 
+
+Please take this into account when reading this manual!
