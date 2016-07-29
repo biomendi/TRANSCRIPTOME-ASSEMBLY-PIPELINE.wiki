@@ -2,7 +2,9 @@
 
 Typically, wet-lab protocols to extract mRNA include an rRNA removal step. However, this step is not fully sensitive and some rRNA carryover is to be expected. So it is likely that rRNA must be filtered.
 
-To filter out the rRNA of my FASTQ files I used [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/). As this program is not installed on UPPMAX, I need download and install it. I will create a new folder to store all programs that are not on UPPMAX:
+To filter out the rRNA of my FASTQ files I used [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/). 
+
+As this program is not installed on UPPMAX, I need download and install it. I will create a new folder to store all programs that are not on UPPMAX:
 
     mkdir ~/src
 
