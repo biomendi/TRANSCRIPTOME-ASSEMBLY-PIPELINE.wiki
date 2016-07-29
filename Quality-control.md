@@ -9,19 +9,19 @@ First, check if FastQC is already installed in your server. Luckily FastQC is av
 
 Then, make a results folder in your home directory:
 
-    mkdir ~/results
-    cd results
+    mkdir /home/smontero/results
+    cd /home/smontero/results
 
-Inside, make a folder to store input files:
+Make a folder to store input files:
 
-    mkdir rawdata_QC
-    cd rawdata_QC
+    mkdir /home/smontero/results/rawdata_QC
+    cd /home/smontero/results/rawdata_QC
 
 ### How to run FastQC?
 
 Run FastQC for each FASTQ file independently as follows:
 
-    fastqc -o /results/rawdata_QC -t 16 --noextract /rawdata/intestine_1.fq.gz
+    fastqc -o ~/results/rawdata_QC -t 16 --noextract ~/rawdata/intestine_1.fq.gz
 
 The output of FastQC is a zip archive containing an HTML document, which is subdivided into sections describing the specific metrics that were analyzed. There is a bunch of information on how to interpret its results at the [FastQC documentation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/). 
 
