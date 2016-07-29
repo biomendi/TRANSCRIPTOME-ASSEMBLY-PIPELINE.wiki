@@ -1,6 +1,6 @@
 ## **Quick guide to build de-novo assemblies**
 
-This is the pipeline that I have been using to pre-process and analyze RNA-Seq data.
+This is the pipeline that I have been using to pre-process and analyze RNA-Seq data and construct de-novo assemblies.
 
 ### Pipeline Overview
 
