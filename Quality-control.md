@@ -21,7 +21,7 @@ Make a folder to store input files:
 
 Run FastQC for each FASTQ file independently as follows:
 
-    fastqc -o ~/results/rawdata_QC -t 16 --noextract ~/rawdata/intestine_1.fq.gz
+    fastqc -o ~/results/rawdata_QC -t 16 --noextract ~/raw_data/intestine_1.fq.gz
 
 The output of FastQC is a zip archive containing an HTML document, which is subdivided into sections describing the specific metrics that were analyzed. There is a bunch of information on how to interpret its results at the [FastQC documentation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/). 
 
