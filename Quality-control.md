@@ -9,13 +9,13 @@ First, check if FastQC is already installed in your server. Luckily FastQC is av
 
 Then, make a results folder in your home directory:
 
-    mkdir /home/smontero/results
-    cd /home/smontero/results
+    mkdir ~/results
+    cd ~/results
 
 Make a folder to store input files:
 
-    mkdir /home/smontero/results/rawdata_QC
-    cd /home/smontero/results/rawdata_QC
+    mkdir ~/results/rawdata_QC
+    cd ~/results/rawdata_QC
 
 ### How to run FastQC?
 
