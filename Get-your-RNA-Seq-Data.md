@@ -1,4 +1,4 @@
-Raw data received should be provided by your sequencing facility. In the following pipeline, tool command lines are exemplified using A paired-end (PE) FASTQ formatted file set, named accordingly to which tissue they belong to: 
+Raw data should be provided by your sequencing facility. In the following pipeline, tool command lines are exemplified using A paired-end (PE) FASTQ formatted file set, named accordingly to which tissue they belong to: 
 
 intestine_1.fq.gz 
 
