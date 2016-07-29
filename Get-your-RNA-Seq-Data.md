@@ -4,7 +4,7 @@ Raw data should be provided by your sequencing facility. In the following pipeli
 
     intestine_2.fq.gz
 
-First, you need to know **where** is your data. In my case, sequencing data was already stored in UPPMAX (Swedish national supercomputer). UPPMAX is actually the remote machine I will use to analyze my RNA-seq data. So that's very convenient for me :-) 
+First, you need to know **where** is your data. In my case, sequencing data was already stored in [UPPMAX](http://uppmax.uu.se/) (Swedish national supercomputer). UPPMAX is actually the remote machine I will use to analyze my RNA-seq data. So that's very convenient for me :-) 
 
 Once you have found your data, login to your remote machine:
 
