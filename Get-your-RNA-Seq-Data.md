@@ -15,7 +15,7 @@ Create a new folder in your home directory and store your data in:
      mkdir /home/smontero/rawdata
      cp /path/to/your/data/* /home/smontero/rawdata
 
-**Note:** my home directory is /home/smontero 
+**Note:** my home directory is: '/home/smontero' 
 
 Easy, right? Next step: [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control)
 
