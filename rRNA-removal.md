@@ -43,9 +43,13 @@ Now you can filter rRNA from your reads:
     /rfam-5s-db:/home/smontero/src/sortmerna/rRNA_databases/rfam-5.8s-database-id98.fasta,/home/smontero/src/sortmerna/index\
     /rfam-5.8s-db --reads /home/smontero/raw_data/intestine_interleaved.fastq --num_alignments 1 --fastx --aligned intestine_rRNA --other intestine_non_rRNA --log -a 16 -m 64000 --paired_in -v
 
-Finally, you can unmerge your reads again:
+The rRNA-free files are now stored as: **intestine_non_rRNA.fastq**
 
-    /home/smontero/src/sortmerna/scripts/unmerge-paired-reads.sh intestine-sortmerna.fastq intestine_1.fq intestine-sortmerena_2.fq 
+Finally, you can unmerge your filtered file:
+
+    /home/smontero/src/sortmerna/scripts/unmerge-paired-reads.sh intestine_non_rRNA.fastq intestine_non_rRNA_1.fastq intestine_non_rRNA_2.fastq
+
+Easy, right? Next step:
 
 ***
 
