@@ -49,7 +49,8 @@ Finally, you can unmerge your filtered file:
 
     /home/smontero/src/sortmerna/scripts/unmerge-paired-reads.sh intestine_non_rRNA.fastq intestine_non_rRNA_1.fastq intestine_non_rRNA_2.fastq
 
-At this point, we have two rRNA-free files: 
+At this point, we have two rRNA-free files:
+
     intestine_non_rRNA_1.fastq
     intestine_non_rRNA_2.fastq
 
