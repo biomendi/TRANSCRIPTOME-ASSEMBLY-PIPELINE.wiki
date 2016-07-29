@@ -17,7 +17,7 @@ Inside, make a folder to store input files:
     mkdir rawdata_QC
     cd rawdata_QC
 
-Now run FastQC for each FASTQ file independently as follows:
+Now **run FastQC** for each FASTQ file independently as follows:
 
     fastqc -o /results/rawdata_QC -t 16 --noextract /rawdata/intestine_1.fq.gz
 
