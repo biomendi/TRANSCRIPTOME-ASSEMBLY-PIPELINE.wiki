@@ -31,4 +31,4 @@ Easy, right? Next step: [rRNA removal](https://github.com/biomendi/Pipeline/wiki
 
 -------------
 
-**TIP!** You can use Use SSHFS to Mount Remote File Systems Over SSH. There are several [websites](https://www.digitalocean.com/community/tutorials/how-to-use-sshfs-to-mount-remote-file-systems-over-ssh) explaining how to do it. This allows you to explore remote files on your local computer (very useful!). I use [Fuse for OSX](https://osxfuse.github.io/) on my Macboook Pro. 
+**TIP!** You can use use SSHFS to mount remote file fystems over SSH. There are several [websites](https://www.digitalocean.com/community/tutorials/how-to-use-sshfs-to-mount-remote-file-systems-over-ssh) explaining how to do it. This allows you to explore remote files on your local computer (very useful!). I use [Fuse for OSX](https://osxfuse.github.io/) on my Macboook Pro. 
