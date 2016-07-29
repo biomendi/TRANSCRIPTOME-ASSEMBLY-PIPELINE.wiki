@@ -14,18 +14,18 @@ Then, make a results folder in your home directory:
 
 Inside, make a folder to store input files:
 
-    mkdir 0_rawdata_QC
-    cd 0_rawdata_QC
+    mkdir rawdata_QC
+    cd rawdata_QC
 
 Now run FastQC for each FASTQ file independently as follows:
 
-    fastqc -o /results/0_rawdata_QC -t 16 --noextract /rawdata/intestine_1.fq.gz
+    fastqc -o /results/rawdata_QC -t 16 --noextract /rawdata/intestine_1.fq.gz
 
 The output of FastQC is a zip archive containing an HTML document, which is subdivided into sections describing the specific metrics that were analyzed. There is a bunch of information on how to interpret its results at the [FastQC documentation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/). 
 
 You can retrieve locally this .html file by using:
 
-    scp -r smontero@milou.uppmax.uu.se:~/results/0_rawdata_QC/*html .
+    scp -r smontero@milou.uppmax.uu.se:~/results/rawdata_QC/*html .
 
 Easy, right? Next step: [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal)
 
