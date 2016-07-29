@@ -31,7 +31,7 @@ You can retrieve locally this .html file by using:
 
 Easy, right? Next step: [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal)
 
-**Ops!** If you have already completed "rRNA removal" and 'Quality trimming & adapter removal", next step is: Normalize data
+**Ops!** If you have already completed 'rRNA removal' and 'Quality trimming & adapter removal', next step is: Normalize data
 
 -------------
 
