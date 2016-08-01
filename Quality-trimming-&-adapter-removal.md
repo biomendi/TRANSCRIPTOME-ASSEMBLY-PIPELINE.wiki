@@ -11,7 +11,7 @@ First, we make Trimmomatic available by using the ‘module load’ command. If 
     module load bioinfo-tools
     module load trimmomatic/0.32
 
-Then, we use the command below to run Trimmomatic and remove any adapter sequence from the reads.
+Then, we use the command below to carry out the quality trimming and remove adapter sequences from the reads.
 
     java -Xmx1G -jar /sw/apps/bioinfo/trimmomatic/0.32/milou/trimmomatic-0.32.jar PE -phred33 -threads 16 -trimlog logfile\ 
     /home/smontero/results/1_SortMeRNA/intestine_non_rRNA_1.fastq /home/smontero/results\ 
@@ -33,8 +33,8 @@ The parameters used for Trimmomatic are defined as follows:
 * `ILLUMINACLIP`: parameters for the adapter clipping.
 * `TruSeq_adapters.fa`: text file of adapter sequences to search for.
 * `2:30:10`: adapter-read alignment settings – see manual.
-* `LEADING:5`: cut bases off the start of a read, if below a threshold quality.
-* `TRAILING:5`: cut bases off the end of a read, if below a threshold quality.
-* `MINLEN:50`: drop the read if it is below a specified length.
+* `LEADING:5`: cut bases off the start of a read, if quality score < 5.
+* `TRAILING:5`: cut bases off the end of a read, if quality score < 5.
+* `MINLEN:50`: drop the read if it's length < 50.
 
 
