@@ -12,9 +12,26 @@ First, we make Trimmomatic available by using the ‘module load’ command. If 
 Then, we use the command below to run Trimmomatic and remove any adapter sequence from the reads.
 
     java -Xmx1G -jar /sw/apps/bioinfo/trimmomatic/0.32/milou/trimmomatic-0.32.jar PE -phred33 -threads 16 -trimlog logfile\ 
-    /home/smontero/OREOBATES/results/pipeline/2_reads_no_rRNA/intestine_non_rRNA_1.fastq /home/smontero/OREOBATES/results\ 
-    /pipeline/2_reads_no_rRNA/intestine_non_rRNA_2.fastq intestine_left_P_qtrim.fastq  intestine_left_U_qtrim.fastq\ 
+    /home/smontero/results/1_SortMeRNA/intestine_non_rRNA_1.fastq /home/smontero/results\ 
+    /1_SortMeRNA/intestine_non_rRNA_2.fastq intestine_left_P_qtrim.fastq  intestine_left_U_qtrim.fastq\ 
     intestine_right_P_qtrim.fastq  intestine_right_U_qtrim.fastq  ILLUMINACLIP:/home/smontero/src/trimmomatic/TruSeq_adapters.fa:2:30:10 SLIDINGWINDOW:5:20 LEADING:5 TRAILING:5 MINLEN:50 
 
+The parameters used for Trimmomatic are defined as follows:
+
+    * PE: data is paired end
+
+    -phred33: Quality scores are 33 offset
+    -threads 16: number of threads to use
+    -trimlog logfile: name of logfile for summary information
+    paired_end1.fastq: name of input fastq file for left reads
+    paired_end2.fastq: name of input fastq file for right reads
+    Left_paired.fastq: paired trimmed output fastq file for left reads
+    Left_unpaired.fastq: unpaired trimmed output fastq file for left reads
+    Right_paired.fastq: paired trimmed output fastq file for right reads
+    Right_unpaired.fastq: unpaired trimmed output fastq file for right reads
+    ILLUMINACLIP: parameters for the adapter clipping
+    TruSeq3-PE-2.fa: text file of adapter sequences to search for
+    :2:40:15: adapter-read alignment settings – see manual
+    MINLEN:36: delete reads trimmed below length MINLEN
 
 
