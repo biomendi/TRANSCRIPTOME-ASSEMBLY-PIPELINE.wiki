@@ -11,7 +11,7 @@ Then, create a new folder to store your normalized data.
 
     mkdir /home/smontero/results/normalized_data
 
-However, for convenience you go to:
+However, for convenience you go to the folder where your trimmed reads are:
 
     cd /home/smontero/results/Trimmomatic/
 
