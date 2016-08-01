@@ -12,7 +12,7 @@ Then, make a results folder in your home directory:
     mkdir ~/results
     cd ~/results
 
-Make a folder to store input files:
+Make a folder to store output files:
 
     mkdir ~/results/rawdata_QC
     cd ~/results/rawdata_QC
