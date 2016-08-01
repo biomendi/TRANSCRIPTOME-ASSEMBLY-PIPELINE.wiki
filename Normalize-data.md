@@ -30,4 +30,4 @@ As result, you get your normalized files:
 
 Easy right? Next step: [Merge data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Merge-data)
 
-**Ops!** Skip this in case you only have one single tissues per sample. Please go to: [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly)
+**Ops!** Skip this in case you only have one single tissues per sample. If so, please go to: [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly)
