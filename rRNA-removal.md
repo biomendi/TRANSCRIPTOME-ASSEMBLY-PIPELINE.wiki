@@ -12,8 +12,8 @@ Please follow the [SortMeRNA manual](http://bioinfo.lifl.fr/RNA/sortmerna/code/S
 
 Once you got it, create a new folder to store your results: 
 
-    mkdir ~/results/1_SortMeRNA
-    cd /results/1_SortMeRNA
+    mkdir ~/results/SortMeRNA
+    cd /results/SortMeRNA
 
 ### How to run SortMeRNA?
 
