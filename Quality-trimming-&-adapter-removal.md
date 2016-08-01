@@ -11,9 +11,14 @@ First, we make Trimmomatic available by using the ‘module load’ command. If 
     module load bioinfo-tools
     module load trimmomatic/0.32
 
+Then, create a new folder to store your trimmed reads:
+
+    mkdir /home/smontero/results/Trimmomatic
+    cd /home/smontero/results/Trimmomatic
+
 ### How to run Trimmomatic?
 
-Then, we use the command below to carry out the quality trimming and remove adapter sequences from the reads.
+We use the command below to carry out the quality trimming and remove adapter sequences from the reads.
 
     java -Xmx1G -jar /sw/apps/bioinfo/trimmomatic/0.32/milou/trimmomatic-0.32.jar PE -phred33 -threads 16 -trimlog logfile\ 
     /home/smontero/results/1_SortMeRNA/intestine_non_rRNA_1.fastq /home/smontero/results\ 
