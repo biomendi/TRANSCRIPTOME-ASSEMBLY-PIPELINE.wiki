@@ -14,8 +14,8 @@ Then, make a results folder in your home directory:
 
 Make a folder to store output files:
 
-    mkdir ~/results/rawdata_QC
-    cd ~/results/rawdata_QC
+    mkdir ~/results/quality_control
+    cd ~/results/quality_control
 
 ### How to run FastQC?
 
