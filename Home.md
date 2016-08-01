@@ -14,11 +14,11 @@ This is the pipeline that I have been using to pre-process, analyze RNA-Seq data
 
 5. [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control) (again) (**FastQC**)
 
-6. Normalize data (**Trinity**)
+6. [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (**Trinity**)
 
 7. Merge data (_only when you have multiple tissues per sample, if not, go to step 9_)
 
-8. Normalize data (again) (**Trinity**)
+8. [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (again) (**Trinity**)
 
 9. De-novo assembly (**Trinity**)
 
