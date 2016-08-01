@@ -22,7 +22,7 @@ This is the pipeline that I have been using to pre-process, analyze RNA-Seq data
 
 9. [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly) (**Trinity**)
 
-10. Gene annotation (**Trinotate**)
+10. [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation) (**Trinotate**)
 
-11. Isoform filtering
+11. [Isoform filtering](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Isoform-filtering)
           
