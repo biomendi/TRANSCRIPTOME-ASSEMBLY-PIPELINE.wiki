@@ -4,7 +4,7 @@ As you may know, Illumina sequencers have certain issues we must solve. On the o
 
 To solve both problems (quality trimming and adapter removal) I used [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).
 
-First, we will need to make the Trimmomatic software available to you by using the ‘module load’ command. Again, if Trimmomatic is not installed in your machine, you must [download it](http://www.usadellab.org/cms/?page=trimmomatic) and install it.  
+First, we will need to make the Trimmomatic software available to you by using the ‘module load’ command. If Trimmomatic is not already installed in your machine, you must [download it](http://www.usadellab.org/cms/?page=trimmomatic) and install it on your own.  
 
     module load bioinfo-tools
     module load trimmomatic/0.32
