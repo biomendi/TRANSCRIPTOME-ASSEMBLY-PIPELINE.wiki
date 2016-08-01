@@ -18,7 +18,3 @@ and for the right reads:
     spleen_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_right.fq
 
 Easy right? Next step: [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (2nd time).
-
-**Ops!** Skip this if you have already normalized your data after merging tissues. 
-
-If so, please go to: [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly)
