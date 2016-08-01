@@ -44,6 +44,6 @@ The parameters used for Trimmomatic are defined as follows:
 
     2:30:10: adapter-read alignment settings – see manual.
 
-    MINLEN:36: delete reads trimmed below length MINLEN.
+    MINLEN:50: delete reads trimmed below length MINLEN.
 
 
