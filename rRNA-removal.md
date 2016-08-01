@@ -6,14 +6,14 @@ To filter out the rRNA of my FASTQ files I used [SortMeRNA](http://bioinfo.lifl.
 
 As this program is not installed on UPPMAX, I need download and install it. I will create a new folder to store all programs that are not on UPPMAX:
 
-    mkdir ~/src
+    mkdir /home/smontero/src
 
 Please follow the [SortMeRNA manual](http://bioinfo.lifl.fr/RNA/sortmerna/code/SortMeRNA-user-manual-v2.1.pdf) to install this program on your own machine.
 
 Once you got it, create a new folder to store your results: 
 
-    mkdir ~/results/SortMeRNA
-    cd /results/SortMeRNA
+    mkdir /home/smontero/results/SortMeRNA
+    cd /home/smontero/results/SortMeRNA
 
 ### How to run SortMeRNA?
 
@@ -62,6 +62,6 @@ Easy, right? Next step: [Quality trimming & adapter removal](https://github.com/
 
 (\*) **TRICK!** Create a new folder in your home directory and named it 'bin' (for convenience). Add it to your PATH (variable). Then copy your programs of interest in this folder to quick access them.
     
-    mkdir ~/bin
+    mkdir home/smontero/bin
     cp /home/smontero/src/sortmerna/indexdb_rna /home/smontero/bin
     export PATH=/home/smontero/bin
