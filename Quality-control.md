@@ -31,7 +31,7 @@ You can retrieve locally this .html file by using:
 
 Easy, right? Next step: [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal)
 
-**Ops!** If you have already completed [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal) and [Quality trimming & adapter removal](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-trimming-&-adapter-removal), next step is: Normalize data
+**Ops!** If this is the second time and you have already completed [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal) and [Quality trimming & adapter removal](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-trimming-&-adapter-removal), the next step is: [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data)
 
 -------------
 
