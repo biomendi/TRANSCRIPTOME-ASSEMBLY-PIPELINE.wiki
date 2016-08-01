@@ -4,12 +4,17 @@ As you may know, Illumina sequencers have certain issues we must solve. On the o
 
 To solve both problems (quality trimming and adapter removal) I used [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).
 
-First, we will need to make the Trimmomatic software available to you by using the ‘module load’ command. If Trimmomatic is not already installed in your machine, you must [download it](http://www.usadellab.org/cms/?page=trimmomatic) and install it on your own.  
+First, we make Trimmomatic available by using the ‘module load’ command. If Trimmomatic is not installed in your machine, you must [download it](http://www.usadellab.org/cms/?page=trimmomatic) and install it on your own.  
 
     module load bioinfo-tools
     module load trimmomatic/0.32
 
-Then, we use command below will run Trimmomatic and remove any adapter sequence from the reads. 
+Then, we use the command below to run Trimmomatic and remove any adapter sequence from the reads.
+
+    java -Xmx1G -jar /sw/apps/bioinfo/trimmomatic/0.32/milou/trimmomatic-0.32.jar PE -phred33 -threads 16 -trimlog logfile\ 
+    /home/smontero/OREOBATES/results/pipeline/2_reads_no_rRNA/intestine_non_rRNA_1.fastq /home/smontero/OREOBATES/results\ 
+    /pipeline/2_reads_no_rRNA/intestine_non_rRNA_2.fastq intestine_left_P_qtrim.fastq  intestine_left_U_qtrim.fastq\ 
+    intestine_right_P_qtrim.fastq  intestine_right_U_qtrim.fastq  ILLUMINACLIP:/home/smontero/src/trimmomatic/TruSeq_adapters.fa:2:30:10 SLIDINGWINDOW:5:20 LEADING:5 TRAILING:5 MINLEN:50 
 
 
 
