@@ -7,12 +7,12 @@ First, go to the folder where your normalized tissues are:
 UNIX systems have a built-in command for concatenating files. But remember, you should concatenate left and right reads 
 separately!
 
-So for left reads, just do:
+So for the left reads, just do:
 
     cat intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq liver_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
     spleen_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_left.fq
 
-and for right reads:
+and for the right reads:
 
     cat intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq liver_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
     spleen_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_right.fq
