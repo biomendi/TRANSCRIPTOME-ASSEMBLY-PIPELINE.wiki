@@ -62,6 +62,6 @@ Easy, right? Next step: [Quality trimming & adapter removal](https://github.com/
 
 (\*) **TRICK!** Create a new folder in your home directory and named it 'bin' (for convenience). Add it to your PATH (variable). Then copy your programs of interest in this folder to quick access them.
     
-    mkdir home/smontero/bin
+    mkdir /home/smontero/bin
     cp /home/smontero/src/sortmerna/indexdb_rna /home/smontero/bin
     export PATH=/home/smontero/bin
