@@ -39,6 +39,18 @@ The parameters used for Trimmomatic are defined as follows:
 * `TRAILING:5`: cut bases off the end of a read, if quality score < 5.
 * `MINLEN:50`: drop the read if it's length < 50.
 
+As a result, we have four trimmed files:
+
+    intestine_left_P_qtrim.fastq
+    intestine_left_U_qtrim.fastq
+    intestine_right_P_qtrim.fastq
+    intestine_right_U_qtrim.fastq
+
+Although we are going to use only the paired ones.
+
+    intestine_left_P_qtrim.fastq
+    intestine_right_P_qtrim.fastq
+
 Now you can perform again the [Quality control](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-control) and check if it worked!
 
 Easy right? Next step: [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data)
