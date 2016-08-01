@@ -4,4 +4,9 @@ Large RNA-seq data sets will have a large excess of reads corresponding to moder
 
 First, we make Trinity available by using the ‘module load’ command. If Trinity is not installed in your machine, you must [download it](https://github.com/trinityrnaseq/trinityrnaseq/releases) and install it on your own. 
 
+    module load bioinfo-tools
+    module load trinity
+
+### How to run In Silico Normalization?
+
 
