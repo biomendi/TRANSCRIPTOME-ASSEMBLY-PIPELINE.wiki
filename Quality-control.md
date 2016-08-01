@@ -9,25 +9,25 @@ First, check if FastQC is already installed in your server. Luckily FastQC is av
 
 Then, make a results folder in your home directory:
 
-    mkdir ~/results
-    cd ~/results
+    mkdir /home/smontero/results
+    cd /home/smontero/results
 
 Make a folder to store output files:
 
-    mkdir ~/results/quality_control
-    cd ~/results/quality_control
+    mkdir /home/smontero/results/quality_control
+    cd /home/smontero/results/quality_control
 
 ### How to run FastQC?
 
 Run FastQC for each FASTQ file independently as follows:
 
-    fastqc -o ~/results/quality_control -t 16 --noextract ~/raw_data/intestine_1.fq.gz
+    fastqc -o /home/smontero/results/quality_control -t 16 --noextract /home/smontero/raw_data/intestine_1.fq.gz
 
 The output of FastQC is a zip archive containing an HTML document, which is subdivided into sections describing the specific metrics that were analyzed. There is a bunch of information on how to interpret its results at the [FastQC documentation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/). 
 
 You can retrieve locally this .html file by using:
 
-    scp -r smontero@milou.uppmax.uu.se:~/results/quality_control/*html .
+    scp -r smontero@milou.uppmax.uu.se:/home/smontero/results/quality_control/*html .
 
 Easy, right? Next step: [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal)
 
