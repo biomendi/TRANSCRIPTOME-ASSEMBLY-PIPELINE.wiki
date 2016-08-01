@@ -21,7 +21,6 @@ Then, we use the command below to run Trimmomatic and remove any adapter sequenc
 The parameters used for Trimmomatic are defined as follows:
 
 * `PE`: data is paired end.
-
 * `-phred33`: Quality scores are 33 offset.
 
 * `-threads 16`: number of threads to use.
