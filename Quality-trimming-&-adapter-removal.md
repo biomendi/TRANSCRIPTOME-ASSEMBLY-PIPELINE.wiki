@@ -11,6 +11,8 @@ First, we make Trimmomatic available by using the ‘module load’ command. If 
     module load bioinfo-tools
     module load trimmomatic/0.32
 
+### How to run Trimmomatic?
+
 Then, we use the command below to carry out the quality trimming and remove adapter sequences from the reads.
 
     java -Xmx1G -jar /sw/apps/bioinfo/trimmomatic/0.32/milou/trimmomatic-0.32.jar PE -phred33 -threads 16 -trimlog logfile\ 
