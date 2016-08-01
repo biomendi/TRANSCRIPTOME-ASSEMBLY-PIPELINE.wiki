@@ -11,9 +11,13 @@ Then, create a new folder to store your normalized data.
 
     mkdir /home/smontero/results/normalized_data
 
-### How to run In Silico Normalization?
+However, for convenience you go to:
 
     cd /home/smontero/results/Trimmomatic/
+
+### How to run In Silico Normalization?
+
+Now you run normalization like so: 
 
     /sw/apps/bioinfo/trinity/2.1.0/milou/util/insilico_read_normalization.pl --seqType fq --JM 100G --max_cov 50\ 
     --left intestine_left_P_qtrim.fastq --right intestine_right_P_qtrim.fastq --pairs_together --PARALLEL_STATS --CPU 16\ 
