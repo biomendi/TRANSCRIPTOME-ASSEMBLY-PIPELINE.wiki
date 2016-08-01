@@ -4,7 +4,17 @@ First, go to the folder where your normalized tissues are:
 
     cd /home/smontero/results/normalized_data
 
-UNIX systems have a built-in command for concatenating files. So, just do:
+UNIX systems have a built-in command for concatenating files. But remember, you should concatenate left and right reads 
+separately!
 
-    cat intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq liver_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq spleen_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq
+So for left reads, just do:
 
+    cat intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq liver_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
+    spleen_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_left.fq
+
+and for right reads:
+
+    cat intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq liver_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
+    spleen_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_right.fq
+
+Easy right? Next step: [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly)
