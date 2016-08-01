@@ -46,7 +46,7 @@ As a result, we have four trimmed files:
     intestine_right_P_qtrim.fastq
     intestine_right_U_qtrim.fastq
 
-Although we are going to use only the paired ones.
+Although we are going to use only the paired ones:
 
     intestine_left_P_qtrim.fastq
     intestine_right_P_qtrim.fastq
