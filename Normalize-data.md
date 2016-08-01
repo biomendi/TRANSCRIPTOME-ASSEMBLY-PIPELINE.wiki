@@ -17,9 +17,17 @@ However, for convenience you go to:
 
 ### How to run In Silico Normalization?
 
-Now you run normalization like so: 
+Now you can run normalization like so: 
 
     /sw/apps/bioinfo/trinity/2.1.0/milou/util/insilico_read_normalization.pl --seqType fq --JM 100G --max_cov 50\ 
     --left intestine_left_P_qtrim.fastq --right intestine_right_P_qtrim.fastq --pairs_together --PARALLEL_STATS --CPU 16\ 
     --output /home/smontero/results/normalized_data
 
+As result, you got your normalized files: 
+
+    intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq
+    intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq
+
+Easy right? Next step: [Merge data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Merge-data)
+
+**Ops!** Skip this in case you only have one single tissues per sample, and go to: [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly)
