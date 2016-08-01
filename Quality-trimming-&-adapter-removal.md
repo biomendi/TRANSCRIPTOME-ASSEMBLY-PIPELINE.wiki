@@ -39,4 +39,7 @@ The parameters used for Trimmomatic are defined as follows:
 * `TRAILING:5`: cut bases off the end of a read, if quality score < 5.
 * `MINLEN:50`: drop the read if it's length < 50.
 
+Now you can perform again the [Quality control](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-control) and check if it worked!
+
+Easy right? Next step: [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data)
 
