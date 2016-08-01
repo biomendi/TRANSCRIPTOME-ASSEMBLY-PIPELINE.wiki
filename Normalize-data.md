@@ -23,7 +23,7 @@ Now you can run normalization like so:
     --left intestine_left_P_qtrim.fastq --right intestine_right_P_qtrim.fastq --pairs_together --PARALLEL_STATS --CPU 16\ 
     --output /home/smontero/results/normalized_data
 
-As result, you got your normalized files: 
+As result, you get your normalized files: 
 
     intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq
     intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq
