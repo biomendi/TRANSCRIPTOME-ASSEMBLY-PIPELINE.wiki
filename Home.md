@@ -16,11 +16,11 @@ This is the pipeline that I have been using to pre-process, analyze RNA-Seq data
 
 6. [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (**Trinity**)
 
-7. Merge data (_only when you have multiple tissues per sample, if not, go to step 9_)
+7. [Merge data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Merge-data) (_only when you have multiple tissues per sample, if not, go to step 9_)
 
 8. [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (again) (**Trinity**)
 
-9. De-novo assembly (**Trinity**)
+9. [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly) (**Trinity**)
 
 10. Gene annotation (**Trinotate**)
 
