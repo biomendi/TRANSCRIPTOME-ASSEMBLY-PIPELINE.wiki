@@ -17,12 +17,23 @@ However, for convenience we go to the folder where normalized data is:
 
     cd /home/smontero/results/normalized_data
 
-### How to run _De-novo_ Assembly in Trinity?
+### How to run _De-novo_ assembly in Trinity?
 
-You can perform _de-novo_ assembly like so:
+You can perform a de-novo assembly like so:
 
     $TRINITY_HOME/Trinity --seqType fq --SS_lib_type RF --left intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
     --right intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq --CPU 16 --max_memory 100G  --output /home/smontero/results/de_novo_assemby
 
 
+The parameters used for de-novo assembly are defined as follows:
+
+* `--seqType fq`: data is FASTQ.
+* `--JM 100G`: number of GB of RAM to use for k-mer counting.
+* `--max_cov 50`: targeted maximum coverage for reads.
+* `--left intestine_left_P_qtrim.fastq`: left reads.
+* `--right intestine_right_P_qtrim.fastq`: right reads.
+* `--pairs_together`: process paired reads at the same time.
+* `--PARALLEL_STATS`: generate read stats in parallel for paired reads.
+* `--CPU 16`: number of threads to use.
+* `--output`: name of directory for output.
 
