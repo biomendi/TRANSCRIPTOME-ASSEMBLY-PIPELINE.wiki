@@ -18,10 +18,7 @@
 * `SwissProt`: [Download SwissProt here](ftp://ftp.ebi.ac.uk/pub/databases/uniprot/knowledgebase/)
 * `Pfam domains`:[Download Pfam-A here](ftp://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/)
 
-
-
-
-
+***
 
 First, 
 
