@@ -1,3 +1,7 @@
+[Gene annotation](https://en.wikipedia.org/wiki/Genome_project#Genome_annotation) is the process of attaching biological information to sequences. The basic level of annotation is using BLAST for finding similarities, and then annotating genomes based on that. However, nowadays more and more additional information is added to the annotation pipeline. To automatically annotate our transcripts we use [Trinotate](https://trinotate.github.io/).
+
+***
+
 **Software needed:**
 
 * `Trinotate`: [download it](https://trinotate.github.io/)
@@ -18,7 +22,6 @@
 
 
 
-[Gene annotation](https://en.wikipedia.org/wiki/Genome_project#Genome_annotation) is the process of attaching biological information to sequences. The basic level of annotation is using BLAST for finding similarities, and then annotating genomes based on that. However, nowadays more and more additional information is added to the annotation pipeline. To automatically annotate our transcripts we use [Trinotate](https://trinotate.github.io/).
 
 First, 
 
