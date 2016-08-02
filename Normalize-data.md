@@ -23,6 +23,19 @@ Now you can run normalization like so:
     --left intestine_left_P_qtrim.fastq --right intestine_right_P_qtrim.fastq --pairs_together --PARALLEL_STATS --CPU 16\ 
     --output /home/smontero/results/normalized_data
 
+The parameters used for In Silico Normalization are defined as follows:
+
+* `--seqType fq`: data is FASTQ.
+* `--JM 100G`: number of GB of RAM to use for k-mer counting.
+* `--max_cov 50`: targeted maximum coverage for reads.
+* `--left`: left reads
+* `--right`: right reads
+* `--pairs_together`: process paired reads by averaging stats between pairs and retaining linking info.
+* `--PARALLEL_STATS`: generate read stats in parallel for paired reads
+* `--CPU`: number of threads to use
+* `--output`: name of directory for output
+
+
 As result, you get your normalized files: 
 
     intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq
