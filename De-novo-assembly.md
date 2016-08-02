@@ -19,7 +19,7 @@ However, for convenience we go to the folder where normalized data is:
 
 ### How to run _De-novo_ assembly in Trinity?
 
-You can perform a _de-novo_ assembly like so:
+You can perform a _de-novo_ assembly (*) like so:
 
     $TRINITY_HOME/Trinity --seqType fq --SS_lib_type RF --left intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
     --right intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq --CPU 16 --max_memory 100G  --output /home/smontero/results/de_novo_assemby
@@ -34,3 +34,11 @@ The parameters used to perform _de-novo_ assembly are defined as follows:
 * `--max_memory 100G`: number of GB of RAM to use. 
 * `--output`: name of directory for output.
 
+As a result, you get an assembled transcript fasta file:
+
+    Trinity.fasta 
+
+Easy right? Next step: [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation)
+
+***
+(*) Running a typical Trinity job requires ~1 hour and ~1G RAM per ~1 million PE reads.
