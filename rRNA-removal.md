@@ -51,8 +51,8 @@ The parameters used for SortMeRNA are defined as follows:
 * `--reads`: reads file. 
 * `--num_alignments 1`: report only first alignment per read.
 * `--fastx`: output FASTA/FASTQ file.
-* `--aligned intestine_rRNA`: aligned reads output.
-* `--other intestine_non_rRNA`: rejected reads output.
+* `--aligned intestine_rRNA`: rRNA reads.
+* `--other intestine_non_rRNA`: rRNA-free reads.
 * `--log`: output overall statistics.
 * `-a 16`: number of threats to use. 
 * `-m 64000`: amount of RAM for loading reads into memory.
