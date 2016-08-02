@@ -4,8 +4,8 @@
 * `Trinity`: [download Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
 * `TransDecoder`: [download TransDecoder](https://github.com/TransDecoder/TransDecoder/releases)
 * `sqlite`: [http://www.sqlite.org/](http://www.sqlite.org/)
-* `NCBI BLAST+`: Blast database Homology Search: [https://github.com/trinityrnaseq/trinityrnaseq/wiki](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
-* `HMMER/PFAM`: Protein Domain Identification: [https://github.com/trinityrnaseq/trinityrnaseq/wiki](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
+* `NCBI BLAST+`: [Blast database Homology Search](http://www.ncbi.nlm.nih.gov/books/NBK52640/)
+* `HMMER/PFAM`: [Protein Domain Identification](http://hmmer.org/download.html)
 
 [Gene annotation](https://en.wikipedia.org/wiki/Genome_project#Genome_annotation) is the process of attaching biological information to sequences. The basic level of annotation is using BLAST for finding similarities, and then annotating genomes based on that. However, nowadays more and more additional information is added to the annotation pipeline. 
 
