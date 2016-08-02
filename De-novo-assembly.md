@@ -21,7 +21,8 @@ However, for convenience we go to the folder where normalized data is:
 
 
 
-$TRINITY_HOME/Trinity --seqType fq --SS_lib_type RF --left intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq --right intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq --CPU 16 --max_memory 100G  --output /home/smontero/results/de_novo_assemby
+    $TRINITY_HOME/Trinity --seqType fq --SS_lib_type RF --left intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
+    --right intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq --CPU 16 --max_memory 100G  --output /home/smontero/results/de_novo_assemby
 
 
 
