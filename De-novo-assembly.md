@@ -17,9 +17,9 @@ However, for convenience we go to the folder where normalized data is:
 
     cd /home/smontero/results/normalized_data
 
-### How to run De-novo assembly in Trinity?
+### How to run _De-novo_ Assembly in Trinity?
 
-
+You can perform _de-novo_ assembly like so:
 
     $TRINITY_HOME/Trinity --seqType fq --SS_lib_type RF --left intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
     --right intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq --CPU 16 --max_memory 100G  --output /home/smontero/results/de_novo_assemby
