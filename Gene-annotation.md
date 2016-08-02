@@ -6,6 +6,8 @@
 * `sqlite`: [http://www.sqlite.org/](http://www.sqlite.org/)
 * `NCBI BLAST+`: [Blast database Homology Search](http://www.ncbi.nlm.nih.gov/books/NBK52640/)
 * `HMMER/PFAM`: [Protein Domain Identification](http://hmmer.org/download.html)
+* `signalP v4`: [Free academic download](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp)
+* `tmhmm v2`: [Free academic download](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm)
 
 [Gene annotation](https://en.wikipedia.org/wiki/Genome_project#Genome_annotation) is the process of attaching biological information to sequences. The basic level of annotation is using BLAST for finding similarities, and then annotating genomes based on that. However, nowadays more and more additional information is added to the annotation pipeline. To automatically annotate our transcripts we use [Trinotate](https://trinotate.github.io/).
 
