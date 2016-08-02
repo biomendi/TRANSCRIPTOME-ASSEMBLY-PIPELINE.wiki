@@ -28,12 +28,12 @@ The parameters used for In Silico Normalization are defined as follows:
 * `--seqType fq`: data is FASTQ.
 * `--JM 100G`: number of GB of RAM to use for k-mer counting.
 * `--max_cov 50`: targeted maximum coverage for reads.
-* `--left`: left reads
-* `--right`: right reads
-* `--pairs_together`: process paired reads by averaging stats between pairs and retaining linking info.
-* `--PARALLEL_STATS`: generate read stats in parallel for paired reads
-* `--CPU`: number of threads to use
-* `--output`: name of directory for output
+* `--left`: left reads.
+* `--right`: right reads.
+* `--pairs_together`: process paired reads at the same time.
+* `--PARALLEL_STATS`: generate read stats in parallel for paired reads.
+* `--CPU`: number of threads to use.
+* `--output`: name of directory for output.
 
 
 As result, you get your normalized files: 
