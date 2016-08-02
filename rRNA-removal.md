@@ -4,7 +4,7 @@ Typically, wet-lab protocols to extract mRNA include an rRNA removal step. Howev
 
 To filter out the rRNA of my FASTQ files I used [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/). 
 
-As this program is not installed on UPPMAX, I need download and install it. I will create a new folder to store all programs that are not on UPPMAX:
+As this program is not installed on UPPMAX, I downloaded it and installed it myself. I will create a new folder to store all programs that are not on UPPMAX:
 
     mkdir /home/smontero/src
 
