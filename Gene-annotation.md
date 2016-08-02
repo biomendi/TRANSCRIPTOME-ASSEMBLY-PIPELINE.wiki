@@ -1,4 +1,4 @@
-**Software needed: **
+**Software needed:**
 
 * `Trinotate`: [download Trinotate](https://trinotate.github.io/)
 * `Trinity`: [download Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
