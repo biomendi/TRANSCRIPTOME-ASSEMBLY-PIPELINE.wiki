@@ -45,6 +45,20 @@ Now you can filter rRNA from your reads:
     /rfam-5s-db:/home/smontero/src/sortmerna/rRNA_databases/rfam-5.8s-database-id98.fasta,/home/smontero/src/sortmerna/index\
     /rfam-5.8s-db --reads /home/smontero/raw_data/intestine_interleaved.fastq --num_alignments 1 --fastx --aligned intestine_rRNA --other intestine_non_rRNA --log -a 16 -m 64000 --paired_in -v
 
+The parameters used for SortMeRNA are defined as follows:
+
+* `--ref`: FASTA reference file, index file. 
+* `--reads`: reads file. 
+* `--num_alignments 1`: report only first alignment per read.
+* `--fastx`: output FASTA/FASTQ file.
+* `--aligned intestine_rRNA`: aligned reads output file.
+* `--other intestine_non_rRNA`: rejected reads output file.
+* `--log`: output overall statistics.
+* `-a 16`: number of threats to use. 
+* `-m 64000`: amount of RAM for loading reads into memory.
+* `--paired_in`: specifies paired data. 
+* `-v`: verbose.
+
 The rRNA-free files are now stored as: **intestine_non_rRNA.fastq**
 
 Finally, you can unmerge your filtered file:
