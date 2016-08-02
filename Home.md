@@ -1,6 +1,6 @@
 ## **Quick Guide to Build De-novo Assemblies**
 
-This is the pipeline that I have been using to pre-process, analyze RNA-Seq data and reconstruct de-novo assemblies. Please consider adapting file names and paths for your own use. For any inquiry: santiago.montero@ebd.csic.es
+This is a pipeline that you can use to pre-process, analyze RNA-Seq data and reconstruct de-novo assemblies. Please consider adapting file names and paths for your own use. For any inquiry: santiago.montero@ebd.csic.es
 
 ### Pipeline Overview
 
