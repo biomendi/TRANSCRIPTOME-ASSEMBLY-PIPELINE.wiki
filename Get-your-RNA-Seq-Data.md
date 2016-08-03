@@ -2,9 +2,9 @@ Raw data should be provided by your sequencing facility.
 
 In the following pipeline, tool command lines are exemplified using a paired-end (PE) FASTQ formatted file set, named accordingly to which tissue they belong to: 
 
-    intestine_1.fq.gz 
+    [brain_1.fastq](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/brain_1.fastq)
 
-    intestine_2.fq.gz
+    [brain_2.fastq](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/brain_2.fastq)
 
 First, you need to know **where** is your data. In my case, sequencing data was stored in [UPPMAX](http://uppmax.uu.se/) (Swedish national supercomputer). UPPMAX is actually the remote machine I will use to analyze my RNA-seq data. So that's very convenient for me :-) 
 
