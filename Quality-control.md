@@ -1,6 +1,6 @@
 - Software needed: [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
 
-After receiving the RNA-seq FASTQ files from the sequencing facility, it is essential to performed initial quality control (QC) assessments. It is important to check: (1) the overall sequence quality, (2) the GC percentage distribution, and (3) the presence/absence of overrepresented sequences. 
+After receiving the RNA-seq FASTQ files from the sequencing facility, it is essential to performed initial quality control (QC) assessments. It is important to check: (1) the overall sequence quality, (2) the GC percentage distribution, and (3) the presence/absence of overrepresented sequences. **We do this by using [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/).**
 
 First, check if FastQC is already installed in your server. If not, you must [download it](http://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc) and [install it](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/INSTALL.txt). Luckily FastQC is available as a module on UPPMAX, so I just need to load it:
 
