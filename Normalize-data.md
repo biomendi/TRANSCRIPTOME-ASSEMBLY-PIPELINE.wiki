@@ -2,7 +2,7 @@
 
 Large RNA-seq data sets will have a large excess of reads corresponding to moderately and highly expressed transcripts, and these are far more than what are needed for their assembly. By removing the excess reads, we can lower memory consumption and speed up the assembly process. In silico normalization is an effective way of identifying and removing those excess reads.
 
-To normalize our reads we are going to use a process integrated into [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki). 
+**To normalize our reads we use a process integrated into **[Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki). 
 
 First, we make Trinity available by using the ‘module load’ command. If Trinity is not installed in your machine, you must [download it](https://github.com/trinityrnaseq/trinityrnaseq/releases) and install it on your own. 
 
