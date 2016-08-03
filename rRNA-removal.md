@@ -29,7 +29,7 @@ First, index the 8 rRNA databases using 'indexdb_rna' (*)
 Then, decompress and merge your reads:
 
     gunzip /home/smontero/raw_data/*.fq.gz
-    /home/smontero/src/sortmerna/scripts/merge-paired-reads.sh intestine_1.fq intestine_2.fq intestine-interleaved.fq
+    /home/smontero/src/sortmerna/scripts/merge-paired-reads.sh brain_1.fq brain_2.fq brain-interleaved.fq
 
 Now you can filter rRNA from your reads:
 
@@ -41,7 +41,7 @@ Now you can filter rRNA from your reads:
     /silva-euk-18s-db:/home/smontero/src/sortmerna/rRNA_databases/silva-euk-28s-id98.fasta,/home/smontero/src/sortmerna/index\
     /silva-euk-28s:/home/smontero/src/sortmerna/rRNA_databases/rfam-5s-database-id98.fasta,/home/smontero/src/sortmerna/index\
     /rfam-5s-db:/home/smontero/src/sortmerna/rRNA_databases/rfam-5.8s-database-id98.fasta,/home/smontero/src/sortmerna/index\
-    /rfam-5.8s-db --reads /home/smontero/raw_data/intestine_interleaved.fastq --num_alignments 1 --fastx --aligned intestine_rRNA --other intestine_non_rRNA --log -a 16 -m 64000 --paired_in -v
+    /rfam-5.8s-db --reads /home/smontero/raw_data/brain_interleaved.fastq --num_alignments 1 --fastx --aligned brain_rRNA --other brain_non_rRNA --log -a 16 -m 64000 --paired_in -v
 
 The parameters used for SortMeRNA are defined as follows:
 
@@ -49,24 +49,24 @@ The parameters used for SortMeRNA are defined as follows:
 * `--reads`: reads file. 
 * `--num_alignments 1`: report only first alignment per read.
 * `--fastx`: output FASTA/FASTQ file.
-* `--aligned intestine_rRNA`: rRNA reads.
-* `--other intestine_non_rRNA`: rRNA-free reads.
+* `--aligned brain_rRNA`: rRNA reads.
+* `--other brain_non_rRNA`: rRNA-free reads.
 * `--log`: output overall statistics.
 * `-a 16`: number of threats to use. 
 * `-m 64000`: amount of RAM for loading reads into memory.
 * `--paired_in`: specifies paired data. 
 * `-v`: verbose.
 
-The rRNA-free files are now stored as: **intestine_non_rRNA.fastq**
+The rRNA-free files are now stored as: **brain_non_rRNA.fastq**
 
 Finally, you can unmerge your filtered file:
 
-    /home/smontero/src/sortmerna/scripts/unmerge-paired-reads.sh intestine_non_rRNA.fastq intestine_non_rRNA_1.fastq intestine_non_rRNA_2.fastq
+    /home/smontero/src/sortmerna/scripts/unmerge-paired-reads.sh brain_non_rRNA.fastq brain_non_rRNA_1.fastq brain_non_rRNA_2.fastq
 
 At this point, we have two rRNA-free files:
 
-    intestine_non_rRNA_1.fastq
-    intestine_non_rRNA_2.fastq
+    brain_non_rRNA_1.fastq
+    brain_non_rRNA_2.fastq
 
 ....................................
 
