@@ -3,8 +3,7 @@
 This is a pipeline that you can use to pre-process, analyze and reconstruct de-novo assemblies using RNA-Seq data. Please consider adapting file names and paths for your own use. For any inquiry, please contact me: santiago.montero@ebd.csic.es
 
 ![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/assembly.png)
-![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/uppmax.png)
-
+![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/uppmax-1.png)
 
 ### Pipeline Overview
 
