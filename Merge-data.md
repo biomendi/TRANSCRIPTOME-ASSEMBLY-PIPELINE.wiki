@@ -4,8 +4,7 @@ First, go to the folder where your normalized tissues are:
 
     cd /home/smontero/results/normalized_data
 
-UNIX systems have a built-in command for concatenating files. But remember, you should concatenate left and right reads 
-separately!
+**UNIX systems have a built-in command for concatenating files ('cat').** But remember, you should concatenate left and right reads separately!
 
 So for the left reads, just do:
 
