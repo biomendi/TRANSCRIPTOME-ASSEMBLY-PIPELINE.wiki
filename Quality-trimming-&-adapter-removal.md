@@ -21,9 +21,9 @@ Then, create a new folder to store your trimmed reads:
 We use the command below to carry out the quality trimming and remove adapter sequences from the reads.
 
     java -Xmx1G -jar /sw/apps/bioinfo/trimmomatic/0.32/milou/trimmomatic-0.32.jar PE -phred33 -threads 16 -trimlog logfile\ 
-    /home/smontero/results/1_SortMeRNA/brain_non_rRNA_1.fastq /home/smontero/results\ 
-    /1_SortMeRNA/brain_non_rRNA_2.fastq brain_left_P_qtrim.fastq  brain_left_U_qtrim.fastq\ 
-    brain_right_P_qtrim.fastq  brain_right_U_qtrim.fastq  ILLUMINACLIP:/home/smontero/src/trimmomatic/TruSeq_adapters.fa:2:30:10 SLIDINGWINDOW:5:20 LEADING:5 TRAILING:5 MINLEN:50 
+    /home/smontero/results/1_SortMeRNA/brain_non_rRNA_1.fq /home/smontero/results\ 
+    /1_SortMeRNA/brain_non_rRNA_2.fq brain_left_P_qtrim.fq  brain_left_U_qtrim.fq\ 
+    brain_right_P_qtrim.fq  brain_right_U_qtrim.fq  ILLUMINACLIP:/home/smontero/src/trimmomatic/TruSeq_adapters.fa:2:30:10 SLIDINGWINDOW:5:20 LEADING:5 TRAILING:5 MINLEN:50 
 
 The parameters used for Trimmomatic are defined as follows:
 
@@ -31,12 +31,12 @@ The parameters used for Trimmomatic are defined as follows:
 * `-phred33`: Quality scores are 33 offset.
 * `-threads 16`: number of threads to use.
 * `-trimlog logfile`: name of logfile for summary information.
-* `brain_non_rRNA_1.fastq`: name of input fastq file for left reads.
-* `brain_non_rRNA_2.fastq`: name of input fastq file for right reads.
-* `brain_left_P_qtrim.fastq`: paired trimmed output fastq file for left reads.
-* `brain_left_U_qtrim.fastq`: unpaired trimmed output fastq file for left reads.
-* `brain_right_P_qtrim.fastq`: paired trimmed output fastq file for right reads.
-* `brain_right_U_qtrim.fastq`: unpaired trimmed output fastq file for right reads.
+* `brain_non_rRNA_1.fq`: name of input fastq file for left reads.
+* `brain_non_rRNA_2.fq`: name of input fastq file for right reads.
+* `brain_left_P_qtrim.fq`: paired trimmed output fastq file for left reads.
+* `brain_left_U_qtrim.fq`: unpaired trimmed output fastq file for left reads.
+* `brain_right_P_qtrim.fq`: paired trimmed output fastq file for right reads.
+* `brain_right_U_qtrim.fq`: unpaired trimmed output fastq file for right reads.
 * `ILLUMINACLIP`: parameters for the adapter clipping.
 * `TruSeq_adapters.fa`: text file of adapter sequences to search for.
 * `2:30:10`: adapter-read alignment settings – see manual.
@@ -46,15 +46,15 @@ The parameters used for Trimmomatic are defined as follows:
 
 As a result, we have four trimmed files:
 
-    brain_left_P_qtrim.fastq
-    brain_left_U_qtrim.fastq
-    brain_right_P_qtrim.fastq
-    brain_right_U_qtrim.fastq
+    brain_left_P_qtrim.fq
+    brain_left_U_qtrim.fq
+    brain_right_P_qtrim.fq
+    brain_right_U_qtrim.fq
 
 Although we are going to use only the paired ones:
 
-    brain_left_P_qtrim.fastq
-    brain_right_P_qtrim.fastq
+    brain_left_P_qtrim.fq
+    brain_right_P_qtrim.fq
 
 Now you can perform again the [Quality control](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-control) and check if it worked!
 
