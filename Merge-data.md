@@ -1,4 +1,4 @@
-If you have multiple tissues by sample (let's say: intestine, liver, spleen) you must concatenate them before performing [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly).
+If you have multiple tissues by sample (let's say: brain & adrenal) you must concatenate them before performing [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly).
 
 First, go to the folder where your normalized tissues are:
 
@@ -8,13 +8,11 @@ First, go to the folder where your normalized tissues are:
 
 So for the left reads, just do:
 
-    cat intestine_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq liver_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
-    spleen_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_left.fq
+    cat brain_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq adrenal_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_left.fq
 
 and for the right reads:
 
-    cat intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq liver_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
-    spleen_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_right.fq
+    cat brain_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq adrenal_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_right.fq
 
 ....................................
 
