@@ -12,9 +12,9 @@
 * `HMMER/PFAM`: [Protein Domain Identification](http://hmmer.org/download.html)
 * `signalP v4`: [Predict signal peptides](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp)
 
->     ##### You should edit the following line to read like so:
+>     ##### You should edit the following line to read like so:
 >     my $MAX_ALLOWED_ENTRIES=2000000;  # default is only 10000
->     ##### Also update the path to where you have the signalP software installed:
+>     ##### Also update the path to where you have the signalP software installed:
 >     $ENV{SIGNALP} = '/usr/local/src/signalp-4.1';
 
 * `tmhmm v2`: [Predict transmembrane regions](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm)
@@ -33,7 +33,7 @@
 
 * `Pfam domains`: [Download Pfam-A here](ftp://ftp.ebi.ac.uk/pub/databases/Pfam/) (always use the last version)
 
->     ##### Uncompress and prepare it for use with 'hmmscan' like so:
+>     ##### Uncompress and prepare it for use with 'hmmscan' like so:
 >     gunzip Pfam-A.hmm.gz
 >     hmmpress Pfam-A.hmm
 
@@ -74,22 +74,27 @@ Modify it like so:
     SIGNALP_PROG=/home/smontero/src/signalp-4.1/signalp
     TMHMM_PROG=/home/smontero/src/tmhmm-2.0c/bin/tmhmm
     # RNAMMER_TRANS_PROG=/home/smontero/src/Trinotate-3.0.1/util/rnammer_support/RnammerTranscriptome.pl
-    # RNAMMER=/home/smontero/src/rnammer-1.2/rnammer
+    # RNAMMER=/home/smontero/src/rnammer-1.2/rnammer
     HMMSCAN_PROG=/home/smontero/src/hmmer-3.1b2/binaries/hmmscan
 
     # dbs
     SWISSPROT_PEP=/home/smontero/DBs/TRINOTATE_RESOURCES/TRINOTATE_V3/uniprot_sprot.pep
     PFAM_DB=/home/smontero/DBs/TRINOTATE_RESOURCES/TRINOTATE_V3/Pfam-A.hmm
 
+As you can see, we are not using 'RNAMMER' software on our annotation pipeline. This software is still not well implemented within Trinotate and so we decided to skip it. This is done by setting "RUN=F" in the conf.txt: 
 
+    [RNAMMER]
+    RANK=700
+    RUN=F
+    CMD={__RNAMMER_TRANS_PROG__} --transcriptome {__TRANSCRIPTS_FASTA__} --path_to_rnammer {__RNAMMER__} 
+    # generates file: {__TRANSCRIPTS_FASTA__}.rnammer.gff
 
 ### How to run Trinotate?
 
-You can automatically annotate your transcripts like so:
+Now that we have everything we need, you can automatically annotate your transcripts like so:
 
     /home/smontero/src/Trinotate-3.0.1/auto/autoTrinotate.pl --Trinotate_sqlite Trinotate.sqlite\ 
     --transcripts Trinity.fasta --gene_to_trans_map Trinity.fasta.gene_trans_map --conf conf.txt --CPU 16
-
 
 ***
 
