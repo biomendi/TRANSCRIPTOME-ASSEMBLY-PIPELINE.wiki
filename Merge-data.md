@@ -8,11 +8,11 @@ First, go to the folder where your normalized tissues are:
 
 So for the left reads, just do:
 
-    cat brain_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq adrenal_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_left.fq
+    cat brain_left_P_qtrim.fq.normalized_K25_C50_pctSD200.fq adrenal_left_P_qtrim.fq.normalized_K25_C50_pctSD200.fq > alltissues_left.fq
 
 and for the right reads:
 
-    cat brain_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq adrenal_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_right.fq
+    cat brain_right_P_qtrim.fq.normalized_K25_C50_pctSD200.fq adrenal_right_P_qtrim.fq.normalized_K25_C50_pctSD200.fq > alltissues_right.fq
 
 ....................................
 
