@@ -58,5 +58,11 @@ Although we are going to use only the paired ones:
 
 Now you can perform again the [Quality control](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-control) and check if it worked!
 
+....................................
+
+END OF THIS SECTION
+
+....................................
+
 Easy right? Next step: [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data)
 
