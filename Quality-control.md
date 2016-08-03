@@ -29,6 +29,12 @@ You can retrieve locally this .html file by using:
 
     scp -r smontero@milou.uppmax.uu.se:/home/smontero/results/quality_control/*html .
 
+....................................
+
+END OF THIS SECTION
+
+....................................
+
 Easy, right? Next step: [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal)
 
 **Ops!** If this is the second time and you have already completed [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal) and [Quality trimming & adapter removal](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-trimming-&-adapter-removal), the next step is: [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data)
