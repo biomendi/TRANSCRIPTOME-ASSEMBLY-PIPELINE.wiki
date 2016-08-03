@@ -21,15 +21,15 @@ However, for convenience we go to the folder where normalized data is:
 
 You can perform a _de-novo_ assembly (*) like so:
 
-    $TRINITY_HOME/Trinity --seqType fq --SS_lib_type RF --left brain_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
-    --right brain_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq --CPU 16 --max_memory 100G  --output /home/smontero/results/de_novo_assemby
+    $TRINITY_HOME/Trinity --seqType fq --SS_lib_type RF --left brain_left_P_qtrim.fq.normalized_K25_C50_pctSD200.fq\ 
+    --right brain_right_P_qtrim.fq.normalized_K25_C50_pctSD200.fq --CPU 16 --max_memory 100G  --output /home/smontero/results/de_novo_assemby
 
 The parameters used to perform _de-novo_ assembly are defined as follows:
 
 * `--seqType fq`: data is on FASTQ format.
 * `--SS_lib_type RF`: used for paired-end reads to reflect both ends. 
-* `--left brain_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq`: left reads.
-* `--right brain_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq`: right reads.
+* `--left brain_left_P_qtrim.fq.normalized_K25_C50_pctSD200.fq`: left reads.
+* `--right brain_right_P_qtrim.fq.normalized_K25_C50_pctSD200.fq`: right reads.
 * `--CPU 16`: number of threads to use.
 * `--max_memory 100G`: number of GB of RAM to use. 
 * `--output`: name of directory for output.
