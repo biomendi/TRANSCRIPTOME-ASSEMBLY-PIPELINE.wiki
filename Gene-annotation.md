@@ -61,8 +61,25 @@ Next, identify the Gene/Transcript relationships like so:
 
     /home/smontero/src/trinityrnaseq-2.2.0/util/support_scripts/get_Trinity_gene_to_trans_map.pl Trinity.fasta >  Trinity.fasta.gene_trans_map
 
+Finally, find the **conf.txt** and edit the 'progs' and 'dbs' section to point to your local resources.
 
+    cp /home/smontero/src/Trinotate-3.0.1/auto/conf.txt .
 
+Modify it like so:
+
+    # progs
+    TRANSDECODER_DIR=/home/smontero/src/TransDecoder-3.0.0
+    BLASTX_PROG=/home/smontero/src/ncbi-blast-2.4.0+/bin/blastx
+    BLASTP_PROG=/home/smontero/src/ncbi-blast-2.4.0+/bin/blastp
+    SIGNALP_PROG=/home/smontero/src/signalp-4.1/signalp
+    TMHMM_PROG=/home/smontero/src/tmhmm-2.0c/bin/tmhmm
+    # RNAMMER_TRANS_PROG=/home/smontero/src/Trinotate-3.0.1/util/rnammer_support/RnammerTranscriptome.pl
+    # RNAMMER=/home/smontero/src/rnammer-1.2/rnammer
+    HMMSCAN_PROG=/home/smontero/src/hmmer-3.1b2/binaries/hmmscan
+
+    # dbs
+    SWISSPROT_PEP=/home/smontero/DBs/TRINOTATE_RESOURCES/TRINOTATE_V3/uniprot_sprot.pep
+    PFAM_DB=/home/smontero/DBs/TRINOTATE_RESOURCES/TRINOTATE_V3/Pfam-A.hmm
 
 
 
