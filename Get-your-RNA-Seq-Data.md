@@ -19,6 +19,10 @@ Create a new folder in your home directory (*) and store your data in:
 
 ...
 
+...
+
+...
+
 Easy, right? Next step: [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control)
 
 ------------------------
