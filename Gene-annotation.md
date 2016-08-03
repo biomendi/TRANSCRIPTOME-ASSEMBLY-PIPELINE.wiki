@@ -26,7 +26,8 @@
 
 * `SwissProt`: [Download SwissProt here](ftp://ftp.ebi.ac.uk/pub/databases/uniprot/) (always use the last version)
 
->     ##### Be sure the search database is uncompressed and properly formatted by running the following (requires that blast+ is already installed as indicated above).
+>     ##### Be sure the search database is uncompressed and properly formatted by running the following.
+>     ##### This requires that blast+ is already installed as indicated above.
 >     gunzip uniprot_sprot.pep.gz
 >     makeblastdb -in uniprot_sprot.pep -dbtype prot
 
