@@ -4,9 +4,9 @@
 
 **Software needed:**
 
-* `Trinotate`: [download it](https://trinotate.github.io/)
-* `Trinity`: [download it](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
-* `TransDecoder`: [download it](https://github.com/TransDecoder/TransDecoder/releases)
+* `Trinotate`: [download Trinotate here](https://trinotate.github.io/)
+* `Trinity`: [download Trinity here](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
+* `TransDecoder`: [download TransDecoder here](https://github.com/TransDecoder/TransDecoder/releases)
 * `sqlite`: [http://www.sqlite.org/](http://www.sqlite.org/)
 * `NCBI BLAST+`: [Blast database Homology Search](http://www.ncbi.nlm.nih.gov/books/NBK52640/)
 * `HMMER/PFAM`: [Protein Domain Identification](http://hmmer.org/download.html)
