@@ -22,7 +22,7 @@ However, for convenience you go to the folder where your trimmed reads are:
 Now you can run normalization like so: 
 
     /sw/apps/bioinfo/trinity/2.1.0/milou/util/insilico_read_normalization.pl --seqType fq --JM 100G --max_cov 50\ 
-    --left brain_left_P_qtrim.fastq --right brain_right_P_qtrim.fastq --pairs_together --PARALLEL_STATS --CPU 16\ 
+    --left brain_left_P_qtrim.fq --right brain_right_P_qtrim.fq --pairs_together --PARALLEL_STATS --CPU 16\ 
     --output /home/smontero/results/normalized_data
 
 The parameters used for In Silico Normalization are defined as follows:
@@ -30,8 +30,8 @@ The parameters used for In Silico Normalization are defined as follows:
 * `--seqType fq`: data is FASTQ.
 * `--JM 100G`: number of GB of RAM to use for k-mer counting.
 * `--max_cov 50`: targeted maximum coverage for reads.
-* `--left brain_left_P_qtrim.fastq`: left reads.
-* `--right brain_right_P_qtrim.fastq`: right reads.
+* `--left brain_left_P_qtrim.fq`: left reads.
+* `--right brain_right_P_qtrim.fq`: right reads.
 * `--pairs_together`: process paired reads at the same time.
 * `--PARALLEL_STATS`: generate read stats in parallel for paired reads.
 * `--CPU 16`: number of threads to use.
@@ -40,8 +40,8 @@ The parameters used for In Silico Normalization are defined as follows:
 
 As result, you get your normalized files: 
 
-    brain_left_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq
-    brain_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq
+    brain_left_P_qtrim.fq.normalized_K25_C50_pctSD200.fq
+    brain_right_P_qtrim.fq.normalized_K25_C50_pctSD200.fq
 
 ....................................
 
