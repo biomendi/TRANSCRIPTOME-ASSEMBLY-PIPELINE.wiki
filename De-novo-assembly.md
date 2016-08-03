@@ -2,7 +2,7 @@
 
 [_De-novo_ transcriptome assembly](https://en.wikipedia.org/wiki/De_novo_transcriptome_assembly) is the method of creating a transcriptome without the aid of a reference genome. _De-novo_ assembly is often the preferred method to studying non-model organisms, since it is cheaper and easier than building a genome, and reference-based methods are not possible without an existing genome. The transcriptomes of these organisms can thus reveal novel proteins and their isoforms that are implicated in such unique biological phenomena.
 
-To assembly our reads we are going to use [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki). 
+To assembly our reads we use [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki). 
 
 First, we make Trinity available by using the ‘module load’ command. If Trinity is not installed in your machine, you must [download it](https://github.com/trinityrnaseq/trinityrnaseq/releases) and install it on your own. 
 
