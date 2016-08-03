@@ -7,7 +7,7 @@ However, in the following pipeline, tool command lines are exemplified using a s
 
 You can **download sample data** from here: [brain_1.fq](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/brain_1.fastq) & [brain_2.fq](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/brain_2.fastq)
 
-Please copy all the content of these files and save it on a **plain text editor**, such as jEdit (UNIX), Notepad++ (Microsoft Windows) or TextWrangler (MACINTOSH). 
+Please copy all the content of these files and save it with the same name on a **plain text editor**, such as jEdit (UNIX), Notepad++ (Microsoft Windows) or TextWrangler (MACINTOSH). 
 
 Once you have your data, login to your remote machine:
 
