@@ -53,6 +53,15 @@ Now, retrieve the Trinotate pre-generated SQLite database (*). The Trinotate sof
     wget "https://data.broadinstitute.org/Trinity/Trinotate_v3_RESOURCES/Trinotate_v3.sqlite.gz" -O Trinotate.sqlite.gz
     gunzip Trinotate.sqlite.gz
 
+Then, create a symbolic link to your assembled transcript fasta file:
+
+    ln -s ../home/smontero/results/de_novo_assemby/Trinity.fasta
+
+Next, identify the Gene/Transcript relationships like so:
+
+    /home/smontero/src/trinityrnaseq-2.2.0/util/support_scripts/get_Trinity_gene_to_trans_map.pl Trinity.fasta >  Trinity.fasta.gene_trans_map
+
+
 
 
 
