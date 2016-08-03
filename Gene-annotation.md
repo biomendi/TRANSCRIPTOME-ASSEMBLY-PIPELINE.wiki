@@ -25,13 +25,25 @@
 **Databases required:**
 
 * `SwissProt`: [Download SwissProt here](ftp://ftp.ebi.ac.uk/pub/databases/uniprot/) (always use the last version)
+
+>     ##### Be sure the search database is uncompressed and properly formatted by running the following (requires that blast+ is already installed as indicated above).
+>     gunzip uniprot_sprot.pep.gz
+>     makeblastdb -in uniprot_sprot.pep -dbtype prot
+
 * `Pfam domains`: [Download Pfam-A here](ftp://ftp.ebi.ac.uk/pub/databases/Pfam/) (always use the last version)
+
+>     ##### Uncompress and prepare it for use with 'hmmscan' like so:
+>     gunzip Pfam-A.hmm.gz
+>     hmmpress Pfam-A.hmm
 
 ***
 
+First of all, you must download one-by-one all programs and databases mentioned above. Please make sure you complete all steps. 
+
+
 ### How to run Trinotate?
 
-To can automatically annotate your transcripts like so:
+You can automatically annotate your transcripts like so:
 
     /home/smontero/src/Trinotate-3.0.1/auto/autoTrinotate.pl --Trinotate_sqlite Trinotate.sqlite\ 
     --transcripts Trinity.fasta --gene_to_trans_map Trinity.fasta.gene_trans_map --conf conf.txt --CPU 16
