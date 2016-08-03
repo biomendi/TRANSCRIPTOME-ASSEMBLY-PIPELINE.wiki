@@ -29,7 +29,7 @@ First, index the 8 rRNA databases using 'indexdb_rna' (*)
 Then, decompress and merge your reads:
 
     gunzip /home/smontero/raw_data/*.fq.gz
-    /home/smontero/src/sortmerna/scripts/merge-paired-reads.sh brain_1.fq brain_2.fq brain-interleaved.fq
+    /home/smontero/src/sortmerna/scripts/merge-paired-reads.sh brain_1.fq brain_2.fq brain-interleaved.fastq
 
 Now you can filter rRNA from your reads:
 
