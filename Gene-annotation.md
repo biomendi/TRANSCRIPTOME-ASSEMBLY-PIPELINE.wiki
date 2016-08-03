@@ -61,11 +61,11 @@ Next, identify the Gene/Transcript relationships like so:
 
     /home/smontero/src/trinityrnaseq-2.2.0/util/support_scripts/get_Trinity_gene_to_trans_map.pl Trinity.fasta >  Trinity.fasta.gene_trans_map
 
-Finally, find the **conf.txt** and edit the 'progs' and 'dbs' section to point to your local resources.
+Finally, find the **conf.txt** and copy it to your working directory:
 
     cp /home/smontero/src/Trinotate-3.0.1/auto/conf.txt .
 
-Modify it like so:
+Modify the 'progs' and 'dbs' section in the **conf.txt** to point to your local resources, like so:
 
     # progs
     TRANSDECODER_DIR=/home/smontero/src/TransDecoder-3.0.0
@@ -81,7 +81,7 @@ Modify it like so:
     SWISSPROT_PEP=/home/smontero/DBs/TRINOTATE_RESOURCES/TRINOTATE_V3/uniprot_sprot.pep
     PFAM_DB=/home/smontero/DBs/TRINOTATE_RESOURCES/TRINOTATE_V3/Pfam-A.hmm
 
-As you can see, we are not using 'RNAMMER' software on our annotation pipeline. This software is still not well implemented within Trinotate and so we decided to skip it. This is done by setting "RUN=F" in the conf.txt: 
+As you can see, we are not using 'RNAMMER' software on our annotation pipeline. This software is still not well implemented within Trinotate and so we decided to skip it. This is done by setting "RUN=F" in the **conf.txt**: 
 
     [RNAMMER]
     RANK=700
@@ -91,10 +91,15 @@ As you can see, we are not using 'RNAMMER' software on our annotation pipeline. 
 
 ### How to run Trinotate?
 
-Now that we have everything we need, you can automatically annotate your transcripts like so:
+Now that we have got everything we need, you can automatically annotate your transcripts like so:
 
     /home/smontero/src/Trinotate-3.0.1/auto/autoTrinotate.pl --Trinotate_sqlite Trinotate.sqlite\ 
     --transcripts Trinity.fasta --gene_to_trans_map Trinity.fasta.gene_trans_map --conf conf.txt --CPU 16
+
+As a result, you get an annotation report:
+
+    Trinotate.xls
+
 
 ***
 
