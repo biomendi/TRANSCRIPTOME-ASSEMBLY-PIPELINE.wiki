@@ -29,7 +29,7 @@ First, index the 8 rRNA databases using 'indexdb_rna' (*)
 Then, decompress and merge your reads:
 
     gunzip /home/smontero/raw_data/*.fq.gz
-    /home/smontero/src/sortmerna/scripts/merge-paired-reads.sh brain_1.fq brain_2.fq brain-interleaved.fastq
+    /home/smontero/src/sortmerna/scripts/merge-paired-reads.sh brain_1.fq brain_2.fq brain-interleaved.fq
 
 Now you can filter rRNA from your reads:
 
@@ -41,7 +41,7 @@ Now you can filter rRNA from your reads:
     /silva-euk-18s-db:/home/smontero/src/sortmerna/rRNA_databases/silva-euk-28s-id98.fasta,/home/smontero/src/sortmerna/index\
     /silva-euk-28s:/home/smontero/src/sortmerna/rRNA_databases/rfam-5s-database-id98.fasta,/home/smontero/src/sortmerna/index\
     /rfam-5s-db:/home/smontero/src/sortmerna/rRNA_databases/rfam-5.8s-database-id98.fasta,/home/smontero/src/sortmerna/index\
-    /rfam-5.8s-db --reads /home/smontero/raw_data/brain_interleaved.fastq --num_alignments 1 --fastx --aligned brain_rRNA --other brain_non_rRNA --log -a 16 -m 64000 --paired_in -v
+    /rfam-5.8s-db --reads /home/smontero/raw_data/brain_interleaved.fq --num_alignments 1 --fastx --aligned brain_rRNA --other brain_non_rRNA --log -a 16 -m 64000 --paired_in -v
 
 The parameters used for SortMeRNA are defined as follows:
 
@@ -57,16 +57,16 @@ The parameters used for SortMeRNA are defined as follows:
 * `--paired_in`: specifies paired data. 
 * `-v`: verbose.
 
-The rRNA-free files are now stored as: **brain_non_rRNA.fastq**
+The rRNA-free files are now stored as: **brain_non_rRNA.fq**
 
 Finally, you can unmerge your filtered file:
 
-    /home/smontero/src/sortmerna/scripts/unmerge-paired-reads.sh brain_non_rRNA.fastq brain_non_rRNA_1.fastq brain_non_rRNA_2.fastq
+    /home/smontero/src/sortmerna/scripts/unmerge-paired-reads.sh brain_non_rRNA.fq brain_non_rRNA_1.fq brain_non_rRNA_2.fq
 
 At this point, we have two rRNA-free files:
 
-    brain_non_rRNA_1.fastq
-    brain_non_rRNA_2.fastq
+    brain_non_rRNA_1.fq
+    brain_non_rRNA_2.fq
 
 ....................................
 
