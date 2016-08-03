@@ -91,15 +91,16 @@ As you can see, we are not using 'RNAMMER' software on our annotation pipeline. 
 
 ### How to run Trinotate?
 
-Now that we have got everything we need, you can automatically annotate your transcripts like so:
+Now that we have everything we need, you can automatically annotate your transcripts like so:
 
     /home/smontero/src/Trinotate-3.0.1/auto/autoTrinotate.pl --Trinotate_sqlite Trinotate.sqlite\ 
     --transcripts Trinity.fasta --gene_to_trans_map Trinity.fasta.gene_trans_map --conf conf.txt --CPU 16
 
-As a result, you get an annotation report:
+As a result, you get a gene annotation report that contains information of your transcriptome:
 
     Trinotate.xls
 
+Easy, right? Next and last step: [Isoform filtering](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Isoform-filtering)
 
 ***
 
