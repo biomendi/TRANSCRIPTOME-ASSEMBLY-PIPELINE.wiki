@@ -2,8 +2,6 @@
 
 ***
 
-First of all, you must download one-by-one all programs and databases mentioned below. Please make sure you correctly install all these programs (including post-modifications mentioned below). 
-
 **Software needed:**
 
 * `Trinotate`: [Transcriptome Functional Annotation and Analysis](https://trinotate.github.io/)
@@ -41,6 +39,7 @@ First of all, you must download one-by-one all programs and databases mentioned 
 
 ***
 
+First of all, you must download one-by-one all programs and databases mentioned above. Please make sure you correctly install all these programs (including post-modifications mentioned above). 
 
 
 
