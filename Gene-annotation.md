@@ -12,14 +12,14 @@
 * `HMMER/PFAM`: [Protein Domain Identification](http://hmmer.org/download.html)
 * `signalP v4`: [Predict signal peptides](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp)
 
->     You should edit the following line to read like so:
+>     ##### You should edit the following line to read like so:
 >     my $MAX_ALLOWED_ENTRIES=2000000;  # default is only 10000
->     Also update the path to where you have the signalP software installed:
+>     ##### Also update the path to where you have the signalP software installed:
 >     $ENV{SIGNALP} = '/usr/local/src/signalp-4.1';
 
 * `tmhmm v2`: [Predict transmembrane regions](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm)
 
->     You might need to edit the header lines of the scripts 'tmhmm' and 'tmhmmformat.pl' to:
+>     ##### You might need to edit the header lines of the scripts 'tmhmm' and 'tmhmmformat.pl' to:
 >     #!/usr/bin/env perl
 
 **Databases required:**
