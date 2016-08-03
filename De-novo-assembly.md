@@ -38,6 +38,12 @@ As a result, you get an assembled transcript fasta file:
 
     Trinity.fasta 
 
+....................................
+
+END OF THIS SECTION
+
+....................................
+
 Easy right? Next step: [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation)
 
 ***
