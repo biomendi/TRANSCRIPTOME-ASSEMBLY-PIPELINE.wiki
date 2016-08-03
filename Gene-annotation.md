@@ -96,7 +96,7 @@ Now that we have everything we need, you can automatically annotate your transcr
     /home/smontero/src/Trinotate-3.0.1/auto/autoTrinotate.pl --Trinotate_sqlite Trinotate.sqlite\ 
     --transcripts Trinity.fasta --gene_to_trans_map Trinity.fasta.gene_trans_map --conf conf.txt --CPU 16
 
-As a result, you get a gene annotation report that contains information of your transcriptome:
+As a result, you get an annotation report that contains information of your transcriptome:
 
     Trinotate.xls
 
