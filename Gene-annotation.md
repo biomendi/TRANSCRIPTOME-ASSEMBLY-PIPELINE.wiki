@@ -41,6 +41,20 @@
 
 First of all, you must download one-by-one all programs and databases mentioned above. Please make sure you correctly install all these programs (including post-modifications mentioned above). 
 
+### Get ready everything you need:
+
+Create a new folder to store your annotation results:
+
+    mkdir /home/smontero/results/gene_annotation
+    cd /home/smontero/results/gene_annotation
+
+Now, retrieve the Trinotate pre-generated SQLite database (*). The Trinotate software provides a boilerplate SQLite database that comes pre-populated with a lot of generic data about SWISSPROT records and Pfam domains. Retrieve it like so:
+
+    wget "https://data.broadinstitute.org/Trinity/Trinotate_v3_RESOURCES/Trinotate_v3.sqlite.gz" -O Trinotate.sqlite.gz
+    gunzip Trinotate.sqlite.gz
+
+
+
 
 
 ### How to run Trinotate?
@@ -51,4 +65,6 @@ You can automatically annotate your transcripts like so:
     --transcripts Trinity.fasta --gene_to_trans_map Trinity.fasta.gene_trans_map --conf conf.txt --CPU 16
 
 
+***
 
+(*) The boilerplate Trinotate.sqlite database downloaded above is specific to each software release. The link above will retrieve the sqlite database that is compatible with this current software version (Trinotate v3).
