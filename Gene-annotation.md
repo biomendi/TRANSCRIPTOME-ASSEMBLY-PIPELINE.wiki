@@ -8,10 +8,10 @@
 * `Trinity`: [RNA-Seq de novo transcriptome assembly](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
 * `TransDecoder`: [Find Coding Regions Within Transcripts](https://github.com/TransDecoder/TransDecoder/releases)
 * `sqlite`: [http://www.sqlite.org/](http://www.sqlite.org/)
-* `NCBI BLAST+`: [Blast database Homology Search](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
+* `NCBI BLAST+`: [Homology Search](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
 * `HMMER/PFAM`: [Protein Domain Identification](http://hmmer.org/download.html)
-* `signalP v4`: [Free academic download](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp)
-* `tmhmm v2`: [Free academic download](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm)
+* `signalP v4`: [Predict signal peptides](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp)
+* `tmhmm v2`: [Predict transmembrane regions](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm)
 
 **Databases required:**
 
