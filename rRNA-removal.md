@@ -68,6 +68,12 @@ At this point, we have two rRNA-free files:
     intestine_non_rRNA_1.fastq
     intestine_non_rRNA_2.fastq
 
+....................................
+
+END OF THIS SECTION
+
+....................................
+
 Easy, right? Next step: [Quality trimming & adapter removal](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-trimming-&-adapter-removal)
 
 ***
