@@ -8,7 +8,7 @@
 * `Trinity`: [download Trinity here](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
 * `TransDecoder`: [download TransDecoder here](https://github.com/TransDecoder/TransDecoder/releases)
 * `sqlite`: [http://www.sqlite.org/](http://www.sqlite.org/)
-* `NCBI BLAST+`: [Blast database Homology Search](http://www.ncbi.nlm.nih.gov/books/NBK52640/)
+* `NCBI BLAST+`: [Blast database Homology Search](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
 * `HMMER/PFAM`: [Protein Domain Identification](http://hmmer.org/download.html)
 * `signalP v4`: [Free academic download](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp)
 * `tmhmm v2`: [Free academic download](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm)
