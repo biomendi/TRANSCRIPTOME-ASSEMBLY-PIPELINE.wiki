@@ -16,4 +16,10 @@ and for the right reads:
     cat intestine_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq liver_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq\ 
     spleen_right_P_qtrim.fastq.normalized_K25_C50_pctSD200.fq > alltissues_right.fq
 
+....................................
+
+END OF THIS SECTION
+
+....................................
+
 Easy right? Next step: [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (2nd time).
