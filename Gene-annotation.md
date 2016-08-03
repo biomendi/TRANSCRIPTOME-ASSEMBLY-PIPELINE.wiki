@@ -100,6 +100,12 @@ As a result, you get a gene annotation report that contains information of your 
 
     Trinotate.xls
 
+....................................
+
+END OF THIS SECTION
+
+....................................
+
 Easy, right? Next and last step: [Isoform filtering](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Isoform-filtering)
 
 ***
