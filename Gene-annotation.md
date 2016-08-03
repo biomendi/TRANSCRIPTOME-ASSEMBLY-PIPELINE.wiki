@@ -4,9 +4,9 @@
 
 **Software needed:**
 
-* `Trinotate`: [download Trinotate here](https://trinotate.github.io/)
-* `Trinity`: [download Trinity here](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
-* `TransDecoder`: [download TransDecoder here](https://github.com/TransDecoder/TransDecoder/releases)
+* `Trinotate`: [Transcriptome Functional Annotation and Analysis](https://trinotate.github.io/)
+* `Trinity`: [RNA-Seq de novo transcriptome assembly](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
+* `TransDecoder`: [Find Coding Regions Within Transcripts](https://github.com/TransDecoder/TransDecoder/releases)
 * `sqlite`: [http://www.sqlite.org/](http://www.sqlite.org/)
 * `NCBI BLAST+`: [Blast database Homology Search](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
 * `HMMER/PFAM`: [Protein Domain Identification](http://hmmer.org/download.html)
