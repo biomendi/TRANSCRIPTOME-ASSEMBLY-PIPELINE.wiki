@@ -2,10 +2,10 @@ Raw data should be provided by your sequencing facility.
 
 However, in the following pipeline, tool command lines are exemplified using a small sample dataset from the [Illumina BodyMap 2.0 project](http://www.ensembl.info/blog/2011/05/24/human-bodymap-2-0-data-from-illumina/); specifically, the dataset contains paired-end 50bp reads from brain tissue.
 
-    brain_1.fastq
-    brain_2.fastq
+    brain_1.fq
+    brain_2.fq
 
-You can **download sample data** from here: [brain_1.fastq](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/brain_1.fastq) & [brain_2.fastq](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/brain_2.fastq)
+You can **download sample data** from here: [brain_1.fq](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/brain_1.fastq) & [brain_2.fq](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/brain_2.fastq)
 
 Please copy all the content of these files and save it on a **plain text editor**, such as jEdit (UNIX), Notepad++ (Microsoft Windows) or TextWrangler (MACINTOSH). 
 
