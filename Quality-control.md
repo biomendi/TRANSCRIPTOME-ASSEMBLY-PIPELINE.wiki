@@ -33,6 +33,8 @@ Your report should look like this:
 
 ![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/FastQC_report.png)
 
+A report that looks like this, mean that our data really need some pre-processing ([FastQC documentation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/)).  
+
 ....................................
 
 END OF THIS SECTION
