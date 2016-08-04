@@ -9,7 +9,7 @@ You can **download sample data** from here: [brain_1.fq](https://github.com/biom
 
 > **Remark:** as this Quick Guide uses _de-novo_ approach to build a transcriptome, it is uncommon to use human brain tissue. Rather, _de-novo_ assembly is often the preferred method to studying non-model organisms. Here we use human brain tissue for demonstration purposes.  
 
-Please copy all the content of these files (CTRL/CMD + A) and save it on a **plain text editor**, such as jEdit (UNIX) or TextWrangler (MACINTOSH). 
+Please copy all the content of these files (CTRL/CMD + A) and save it on your Desktop using a **plain text editor**, such as jEdit (UNIX) or TextWrangler (MACINTOSH). 
 
 Once you have your data, open the Terminal and login to your remote machine:
 
@@ -21,8 +21,8 @@ Create a new folder in your remote home directory (*) like so:
 
 Open a **new** Terminal tab and transfer your files from your local host to the remote host:  
 
-     scp /path/to/your/data/brain_1.fq smontero@milou.uppmax.uu.se:/home/smontero/raw_data
-     scp /path/to/your/data/brain_2.fq smontero@milou.uppmax.uu.se:/home/smontero/raw_data
+     scp /path/to/your/Desktop/brain_1.fq smontero@milou.uppmax.uu.se:/home/smontero/raw_data
+     scp /path/to/your/Desktop/brain_2.fq smontero@milou.uppmax.uu.se:/home/smontero/raw_data
 
 ....................................
 
