@@ -18,11 +18,27 @@ Once you have your data, open the Terminal and login to your remote machine:
 Create a new folder in your remote home directory (*) like so:
 
      mkdir /home/smontero/raw_data
+     cd /home/smontero/raw_data
 
 Open a **new** Terminal tab and transfer your files from your local host to the remote host:  
 
      scp /path/to/your/Desktop/brain_1.fq smontero@milou.uppmax.uu.se:/home/smontero/raw_data
      scp /path/to/your/Desktop/brain_2.fq smontero@milou.uppmax.uu.se:/home/smontero/raw_data
+
+Now you can take a look to your data:
+
+    head brain_1.fq
+
+    @ERR030882.1482 HWI-BRUNOP16X_0001:3:1:16997:4347#0/1
+    NNCAAATACAGATGAGGGTACTAAAGTTGTCTTGGTTTTTATTTTATTAT
+    +
+    ##################################################
+    @ERR030882.2595 HWI-BRUNOP16X_0001:3:1:6649:5175#0/1
+    NNCACATCTTTATTGGAAAGGCACAGCTAAGCCCACCCTTGATACAGCAT
+    +
+    ##++***,*)FFFFFFFFFFFFFFFFFFFFFFFFFFF<<FFFFFFF<FFF
+    @ERR030882.5778 HWI-BRUNOP16X_0001:3:1:17645:6013#0/1
+    NNCCCTCTCAATGGCTCCCAAGACCTGCTGCTGGTGCTCTTGGGAGAGGT
 
 ....................................
 
