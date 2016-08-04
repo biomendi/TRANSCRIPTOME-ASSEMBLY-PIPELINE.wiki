@@ -108,6 +108,8 @@ END OF THIS SECTION
 
 Easy, right? Next and last step: [Isoform filtering](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Isoform-filtering)
 
+![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/soclose.png)
+
 ***
 
 (*) The boilerplate Trinotate.sqlite database downloaded above is specific to each software release. The link above will retrieve the sqlite database that is compatible with this current software version (Trinotate v3).
