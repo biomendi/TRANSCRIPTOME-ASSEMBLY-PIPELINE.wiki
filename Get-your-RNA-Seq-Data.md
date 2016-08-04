@@ -29,6 +29,8 @@ Now you can take a look to your data:
 
     head brain_1.fq
 
+Must look like this:
+
     @ERR030882.1482 HWI-BRUNOP16X_0001:3:1:16997:4347#0/1
     NNCAAATACAGATGAGGGTACTAAAGTTGTCTTGGTTTTTATTTTATTAT
     +
