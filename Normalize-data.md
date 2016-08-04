@@ -4,7 +4,7 @@ Large RNA-seq data sets (e.g. > 300M paired end reads) will have a large excess 
 
 **To normalize our reads we use a process integrated into [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki).** 
 
-> **Remark:** in small datasets, such as our human brain tissue sample dataset, normalization may not be needed.
+> **Remark:** in small datasets, such as in our human brain tissue sample dataset, normalization may not be needed.
 
 First, we make Trinity available by using the ‘module load’ command. If Trinity is not installed in your machine, you must [download it](https://github.com/trinityrnaseq/trinityrnaseq/releases) and install it on your own. 
 
