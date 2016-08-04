@@ -31,5 +31,5 @@ This is a pipeline that you can use to pre-process, reconstruct and analyze de-n
 
 ### Citation
 
-Montero-Mendieta, S. (2016): Quick guide to build de-novo assemblies. Available at: https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki
+Montero-Mendieta, S. (2016): _Quick guide to build de-novo assemblies_. Available at: https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki
          
