@@ -9,7 +9,7 @@ You can **download sample data** from here: [brain_1.fq](https://github.com/biom
 
 > **Remark:** as this Quick Guide uses _de-novo_ approach to build a transcriptome, it is uncommon to use human brain tissue. Rather, _de-novo_ assembly is often the preferred method to studying non-model organisms. Here we use human brain tissue for demonstration purposes.  
 
-Please copy all the content of these files and save it with the same name on a **plain text editor**, such as jEdit (UNIX) or TextWrangler (MACINTOSH). 
+Please copy all the content of these files and save it on a **plain text editor**, such as jEdit (UNIX) or TextWrangler (MACINTOSH). 
 
 Once you have your data, login to your remote machine:
 
