@@ -28,4 +28,8 @@ This is a pipeline that you can use to pre-process, reconstruct and analyze de-n
 10. [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation) (**Trinotate**)
 
 11. [Isoform filtering](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Isoform-filtering)
-          
+
+### Citation
+
+Montero-Mendieta, S. (2016): Quick guide to build de-novo assemblies. Available at: https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki
+         
