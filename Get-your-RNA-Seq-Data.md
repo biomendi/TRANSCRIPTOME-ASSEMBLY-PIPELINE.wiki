@@ -11,14 +11,18 @@ You can **download sample data** from here: [brain_1.fq](https://github.com/biom
 
 Please copy all the content of these files (CTRL/CMD + A) and save it on a **plain text editor**, such as jEdit (UNIX) or TextWrangler (MACINTOSH). 
 
-Once you have your data, login to your remote machine:
+Once you have your data, open the Terminal and login to your remote machine:
 
     ssh smontero@milou.uppmax.uu.se
 
-Create a new folder in your home directory (*) and store your data in:
+Create a new folder in your remote home directory (*) like so:
 
      mkdir /home/smontero/raw_data
-     cp /path/to/your/data/* /home/smontero/raw_data
+
+Open a **new** Terminal tab and transfer your files from your local host to the remote host:  
+
+     scp /path/to/your/data/brain_1.fq smontero@milou.uppmax.uu.se:/home/smontero/raw_data
+     scp /path/to/your/data/brain_2.fq smontero@milou.uppmax.uu.se:/home/smontero/raw_data
 
 ....................................
 
