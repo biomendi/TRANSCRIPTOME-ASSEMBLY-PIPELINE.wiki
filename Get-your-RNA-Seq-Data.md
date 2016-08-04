@@ -7,7 +7,7 @@ However, in the following pipeline, tool command lines are exemplified using a s
 
 You can **download sample data** from here: [brain_1.fq](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/brain_1.fastq) & [brain_2.fq](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/brain_2.fastq)
 
-**Remark:** As this Quick Guide uses _de-novo_ approach to build a transcriptome, it is uncommon to use human brain tissue. Rather, _de-novo_ assembly is often the preferred method to studying non-model organisms. Here we use human brain tissue for demonstration purposes.  
+> **Remark:** as this Quick Guide uses _de-novo_ approach to build a transcriptome, it is uncommon to use human brain tissue. Rather, _de-novo_ assembly is often the preferred method to studying non-model organisms. Here we use human brain tissue for demonstration purposes.  
 
 Please copy all the content of these files and save it with the same name on a **plain text editor**, such as jEdit (UNIX) or TextWrangler (MACINTOSH). 
 
