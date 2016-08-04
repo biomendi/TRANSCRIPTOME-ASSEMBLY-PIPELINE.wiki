@@ -31,6 +31,6 @@ Easy, right? Next step: [Quality control](https://github.com/biomendi/Pipeline/w
 ------------------------
 (*) Please note that my home directory is: '/home/smontero'
 
-**Important:** In my case, I used UPPMAX to set-up this pipeline. On UPPMAX some programs are already [available as modules](http://www.uppmax.uu.se/resources/software/installed-software/) and so it is not necessary for me to install them again. You may need to install some programs on your own machine. Also, UPPMAX has several computing nodes with a number of CPUS. Most times I have used 16 CPUS. 
+**Important:** in my case, I used [UPPMAX](http://uppmax.uu.se/) (Swedish National Supercomputer) to set-up this pipeline. On UPPMAX some programs are already [available as modules](http://www.uppmax.uu.se/resources/software/installed-software/) and so it is not necessary for me to install them again. You may need to install some programs on your own machine. Also, UPPMAX has several computing nodes with a number of CPUS. Most times I have used 16 CPUS. 
 
 Please take this into account when reading this manual!
