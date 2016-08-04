@@ -25,8 +25,9 @@ Run FastQC for each FASTQ file independently as follows:
 
 The output of FastQC is a zip archive containing an HTML document, which is subdivided into sections describing the specific metrics that were analyzed. There is a bunch of information on how to interpret its results at the [FastQC documentation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/). 
 
-You can retrieve locally this .html file by using:
+You can unzip and retrieve locally the .html file like so:
 
+    gunzip brain_1.fq.zip
     scp -r smontero@milou.uppmax.uu.se:/home/smontero/results/quality_control/*.html /some/local/directory
 
 Your report should look like this:
