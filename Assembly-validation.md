@@ -12,7 +12,7 @@ Now, run the following, which uses the Bowtie software to align reads back to th
     $TRINITY_HOME/util/bowtie_PE_separate_then_join.pl \
       --target Trinity.fasta \
       --seqType fq \
-      --left left.100k.fastq --right right.100k.fastq \
+      --left brain_1.fastq --right brain_2.fq \
       --aligner bowtie -- -p 2 --all --best --strata -m 300
 
 This creates a 'bowtie_out/' subdirectory that contains a file named:
