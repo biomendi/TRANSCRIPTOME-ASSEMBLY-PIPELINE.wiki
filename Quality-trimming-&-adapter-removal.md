@@ -20,9 +20,9 @@ Then, create a new folder to store your trimmed reads:
 
 Use the command below to carry out the quality trimming and remove adapter sequences from the reads.
 
-    java -Xmx1G -jar /sw/apps/bioinfo/trimmomatic/0.32/milou/trimmomatic-0.32.jar PE -phred33 -threads 16 -trimlog logfile\ 
-    /home/smontero/results/1_SortMeRNA/brain_non_rRNA_1.fq /home/smontero/results\ 
-    /1_SortMeRNA/brain_non_rRNA_2.fq brain_left_P_qtrim.fq  brain_left_U_qtrim.fq\ 
+    java -Xmx1G -jar /sw/apps/bioinfo/trimmomatic/0.32/milou/trimmomatic-0.32.jar PE -phred33 -threads 16 -trimlog logfile \
+    /home/smontero/results/1_SortMeRNA/brain_non_rRNA_1.fq /home/smontero/results \
+    /1_SortMeRNA/brain_non_rRNA_2.fq brain_left_P_qtrim.fq  brain_left_U_qtrim.fq \
     brain_right_P_qtrim.fq  brain_right_U_qtrim.fq  ILLUMINACLIP:/home/smontero/src/trimmomatic/TruSeq_adapters.fa:2:30:10 SLIDINGWINDOW:5:20 LEADING:5 TRAILING:5 MINLEN:50 
 
 The parameters used for Trimmomatic are defined as follows:
