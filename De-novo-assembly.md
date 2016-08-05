@@ -44,6 +44,8 @@ END OF THIS SECTION
 
 ....................................
 
+Now we recommend to check overall quality of the assembly: Map reads back to assembly   
+
 Easy right? Next step: [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation)
 
 ***
