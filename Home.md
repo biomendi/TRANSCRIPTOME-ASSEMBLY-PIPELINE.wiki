@@ -25,6 +25,8 @@ This is a pipeline that you can use to pre-process, reconstruct and analyze de-n
 
 9. [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly) (**Trinity**)
 
+    * [Assembly validation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Assembly-validation)
+
 10. [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation) (**Trinotate**)
 
 ### Citation
