@@ -2,9 +2,9 @@
 
 [_De-novo_ transcriptome assembly](https://en.wikipedia.org/wiki/De_novo_transcriptome_assembly) is the method of creating a transcriptome without the aid of a reference genome. _De-novo_ assembly is often the preferred method to studying non-model organisms, since it is cheaper and easier than building a genome, and reference-based methods are not possible without an existing genome. The transcriptomes of these organisms can thus reveal novel proteins and their isoforms that are implicated in such unique biological phenomena.
 
-**To _de-novo_ assembly our reads we use [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki).**
+**To _de-novo_ assembly your reads use [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki).**
 
-First, we make Trinity available by using the ‘module load’ command. If Trinity is not installed in your machine, you must [download it](https://github.com/trinityrnaseq/trinityrnaseq/releases) and install it on your own. 
+First, make Trinity available by using the ‘module load’ command. If Trinity is not installed in your machine, you must [download it](https://github.com/trinityrnaseq/trinityrnaseq/releases) and install it on your own. 
 
     module load bioinfo-tools
     module load trinity
@@ -13,13 +13,13 @@ Then, create a new folder to store your assembly results.
 
     mkdir /home/smontero/results/de_novo_assembly
 
-However, for convenience we go to the folder where normalized data is:
+However, for convenience go to the folder where normalized data is:
 
     cd /home/smontero/results/normalized_data
 
 ### How to run _De-novo_ assembly in Trinity?
 
-You can perform a _de-novo_ assembly (*) like so:
+Now, you can perform a _de-novo_ assembly (*) like so:
 
     $TRINITY_HOME/Trinity --seqType fq --SS_lib_type RF --left brain_left_P_qtrim.fq.normalized_K25_C50_pctSD200.fq\ 
     --right brain_right_P_qtrim.fq.normalized_K25_C50_pctSD200.fq --CPU 16 --max_memory 100G  --output /home/smontero/results/de_novo_assemby
@@ -44,7 +44,7 @@ END OF THIS SECTION
 
 ....................................
 
-Now we recommend to check overall quality of the assembly: Map reads back to assembly   
+Now it is recommend to check overall quality of the assembly: Mapping reads back to assembly   
 
 Easy right? Next step: [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation)
 
