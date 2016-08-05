@@ -1,12 +1,12 @@
 * Software needed: [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
 
-As you may know, Illumina sequencers have certain issues we must solve. 
+As you may know, Illumina sequencers have certain issues you must solve. 
 
 On the one hand, you may have noticed that the later cycles of the sequencing process have a lower average quality than the earliest cycles. Therefore, low quality bases from the 3' must be filtered until the quality reaches a certain quality-threshold. On the other hand, partial adapter sequences can be found within sequenced reads. Removing adapters can also significantly increase the aligned read proportion. Both issues can be seen in the FastQC report generated on the [quality control](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-control) phase.
 
-**To solve both problems (quality trimming and adapter removal) we use [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).**
+**Solve both problems (quality trimming and adapter removal) using [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).**
 
-First, we make Trimmomatic available by using the ‘module load’ command. If Trimmomatic is not installed in your machine, you must [download it](http://www.usadellab.org/cms/?page=trimmomatic) and install it on your own.  
+First, I make Trimmomatic available by using the ‘module load’ command. If Trimmomatic is not installed in your machine, you must [download it](http://www.usadellab.org/cms/?page=trimmomatic) and install it on your own.  
 
     module load bioinfo-tools
     module load trimmomatic/0.32
@@ -18,7 +18,7 @@ Then, create a new folder to store your trimmed reads:
 
 ### How to run Trimmomatic?
 
-We use the command below to carry out the quality trimming and remove adapter sequences from the reads.
+Use the command below to carry out the quality trimming and remove adapter sequences from the reads.
 
     java -Xmx1G -jar /sw/apps/bioinfo/trimmomatic/0.32/milou/trimmomatic-0.32.jar PE -phred33 -threads 16 -trimlog logfile\ 
     /home/smontero/results/1_SortMeRNA/brain_non_rRNA_1.fq /home/smontero/results\ 
@@ -44,14 +44,14 @@ The parameters used for Trimmomatic are defined as follows:
 * `TRAILING:5`: cut bases off the end of a read, if quality score < 5.
 * `MINLEN:50`: drop the read if it's length < 50.
 
-As a result, we have four trimmed files:
+As a result, you have four trimmed files:
 
     brain_left_P_qtrim.fq
     brain_left_U_qtrim.fq
     brain_right_P_qtrim.fq
     brain_right_U_qtrim.fq
 
-Although we are going to use only the paired ones:
+Although you only need the paired ones:
 
     brain_left_P_qtrim.fq
     brain_right_P_qtrim.fq
