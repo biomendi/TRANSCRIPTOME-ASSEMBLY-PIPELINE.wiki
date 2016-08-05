@@ -4,7 +4,7 @@ Large RNA-seq data sets (e.g. > 300M paired end reads) will have a large excess 
 
 **Normalize your reads using the [In Silico Normalization](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Insilico-Normalization) script integrated into [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki).** 
 
-> **Remark:** in small datasets, such the 'brain' sample dataset used here, normalization may not be needed.
+> **Remark:** in small datasets, such as the 'brain' sample dataset used here, normalization may not be needed.
 
 First, make Trinity available by using the ‘module load’ command. If Trinity is not installed in your machine, you must [download it](https://github.com/trinityrnaseq/trinityrnaseq/releases) and install it on your own. 
 
