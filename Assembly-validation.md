@@ -21,3 +21,5 @@ Finally, to get alignment statistics, just run the following:
 
     $TRINITY_HOME/util/SAM_nameSorted_to_uniq_count_stats.pl \
        bowtie_out/bowtie_out.nameSorted.bam
+
+Your transcriptome assembly should have at least ~70% of the reads mapped as 'proper pairs'. If this is not the case, deeper sequencing is needed. 
