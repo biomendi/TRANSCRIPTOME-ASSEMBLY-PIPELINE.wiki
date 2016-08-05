@@ -15,7 +15,9 @@ Now, run the following, which uses the Bowtie software to align reads back to th
       --left left.100k.fastq --right right.100k.fastq \
       --aligner bowtie -- -p 2 --all --best --strata -m 300
 
-This creates a 'bowtie_out/' subdirectory that contains a file named 'bowtie_out.nameSorted.bam'. 
+This creates a 'bowtie_out/' subdirectory that contains a file named:
+    
+    bowtie_out.nameSorted.bam 
 
 Finally, to get alignment statistics, just run the following:
 
