@@ -1,6 +1,6 @@
 Assembled transcripts might not always fully represent properly paired-end reads, as some transcripts may be fragmented or short and only one fragment read of a pair may align. To evaluate assembly quality, sequenced reads can be mapped back to the your assembled transcripts. Only well supported transcripts should be retained. 
 
-**Map reads back to transcriptome assembly by using a set of [scripts](https://github.com/trinityrnaseq/trinityrnaseq/wiki/RNA-Seq-Read-Representation-by-Trinity-Assembly) integrated into [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki).**
+**Map reads back to assembly by using a set of [scripts](https://github.com/trinityrnaseq/trinityrnaseq/wiki/RNA-Seq-Read-Representation-by-Trinity-Assembly) integrated into [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki).**
 
 First, make [Bowtie](http://bowtie-bio.sourceforge.net/index.shtml) available by using the ‘module load’ command. If Bowtie is not installed in your machine, you must [download it and install it](http://bowtie-bio.sourceforge.net/tutorial.shtml) on your own. 
 
