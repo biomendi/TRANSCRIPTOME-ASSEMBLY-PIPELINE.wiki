@@ -6,7 +6,7 @@ Large RNA-seq data sets (e.g. > 300M paired end reads) will have a large excess 
 
 > **Remark:** in small datasets, such the 'brain' sample dataset used here, normalization may not be needed.
 
-First, we make Trinity available by using the ‘module load’ command. If Trinity is not installed in your machine, you must [download it](https://github.com/trinityrnaseq/trinityrnaseq/releases) and install it on your own. 
+First, make Trinity available by using the ‘module load’ command. If Trinity is not installed in your machine, you must [download it](https://github.com/trinityrnaseq/trinityrnaseq/releases) and install it on your own. 
 
     module load bioinfo-tools
     module load trinity
