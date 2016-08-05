@@ -1,6 +1,6 @@
 * Software needed: [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/)
 
-Typically, wet-lab protocols to extract mRNA include a ribosomal RNA (rRNA) removal step. However, this step is not fully sensitive and some rRNA carryover is to be expected. So it is likely that rRNA must be filtered. **To filter out the rRNA in FASTQ files we use [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/).**
+Typically, wet-lab protocols to extract mRNA include a ribosomal RNA (rRNA) removal step. However, this step is not fully sensitive and some rRNA carryover is to be expected. So it is likely that rRNA must be filtered. **Filter out the rRNA in FASTQ files using [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/).**
 
 As this program is not installed on UPPMAX, I downloaded it and installed it myself. I will create a new folder to store all programs that are not on UPPMAX:
 
@@ -63,7 +63,7 @@ Finally, you can unmerge your filtered file:
 
     /home/smontero/src/sortmerna/scripts/unmerge-paired-reads.sh brain_non_rRNA.fq brain_non_rRNA_1.fq brain_non_rRNA_2.fq
 
-At this point, we have two rRNA-free files:
+At this point, you have two rRNA-free files:
 
     brain_non_rRNA_1.fq
     brain_non_rRNA_2.fq
