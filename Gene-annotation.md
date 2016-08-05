@@ -102,13 +102,11 @@ As a result, you get an annotation report that contains information of your tran
 
 ....................................
 
-END OF THIS SECTION
+THE END
 
 ....................................
 
-![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/soclose.png)
-
-Easy, right? Next and last step: [Isoform filtering](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Isoform-filtering)
+![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/Congratulations.png)
 
 ***
 
