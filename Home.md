@@ -15,13 +15,13 @@ This is a pipeline that you can use to pre-process, reconstruct and analyze de-n
 
 4. [Quality trimming & adapter removal](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-trimming-&-adapter-removal) (**Trimmomatic**)
 
-5. [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control) (again) (**FastQC**)
+5. [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control) (**FastQC**) (again)
 
 6. [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (**Trinity**)
 
 7. [Merge data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Merge-data) (_only when you have multiple tissues per sample, if not, go to step 9_)
 
-8. [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (again) (**Trinity**)
+8. [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (**Trinity**) (again)
 
 9. [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly) (**Trinity**)
 
