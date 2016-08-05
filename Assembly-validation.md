@@ -26,4 +26,10 @@ To get alignment statistics, just run the following:
 
 This will tell you how many sequenced reads are actually mapped back to your _de-novo_ assembly. Your transcriptome assembly should have at least ~70% of the reads mapped as 'proper pairs'. If this is not the case, deeper sequencing is needed. 
 
+....................................
+
+END OF THIS SECTION
+
+....................................
+
 Easy right? Next step: [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation)
