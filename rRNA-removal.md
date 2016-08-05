@@ -1,6 +1,6 @@
 * Software needed: [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/)
 
-Typically, wet-lab protocols to extract mRNA include a ribosomal RNA (rRNA) removal step. However, this step is not fully sensitive and some rRNA carryover is to be expected. So it is likely that rRNA must be filtered. **Filter out the rRNA in FASTQ files using [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/).**
+On transcriptomics analysis, to maximize the quality of your reads, it is important to remove as much ribosomal RNA (rRNA) as possible. Laboratory protocols to extract mRNA must include a rRNA removal step. Even so, this step is not fully sensitive and rRNA carryover can occur. So it is likely that rRNA must be filtered. **Filter out the rRNA in FASTQ files using [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/).**
 
 As this program is not installed on UPPMAX, I downloaded it and installed it myself. I will create a new folder to store all programs that are not on UPPMAX:
 
