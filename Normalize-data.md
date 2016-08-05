@@ -2,7 +2,7 @@
 
 Large RNA-seq data sets (e.g. > 300M paired end reads) will have a large excess of reads corresponding to moderately and highly expressed transcripts, and these are far more than what are needed for their assembly. By removing the excess reads, you can lower memory consumption and speed up the assembly process. In silico normalization is an effective way of identifying and removing those excess reads.
 
-**Normalize your reads using the [In Silico Normalization](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Insilico-Normalization) script integrated into [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki).** 
+**Normalize your reads using the [In Silico Normalization](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Insilico-Normalization) script integrated into [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki) :** 
 
 > **Remark:** in small datasets, such as the 'brain' sample dataset used here, normalization may not be needed.
 
