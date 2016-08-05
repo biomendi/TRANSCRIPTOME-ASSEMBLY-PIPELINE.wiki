@@ -21,7 +21,7 @@ However, for convenience go to the folder where normalized data is:
 
 Now, you can perform a _de-novo_ assembly (*) like so:
 
-    $TRINITY_HOME/Trinity --seqType fq --SS_lib_type RF --left brain_left_P_qtrim.fq.normalized_K25_C50_pctSD200.fq\ 
+    $TRINITY_HOME/Trinity --seqType fq --SS_lib_type RF --left brain_left_P_qtrim.fq.normalized_K25_C50_pctSD200.fq \
     --right brain_right_P_qtrim.fq.normalized_K25_C50_pctSD200.fq --CPU 16 --max_memory 100G  --output /home/smontero/results/de_novo_assemby
 
 The parameters used to perform _de-novo_ assembly are defined as follows:
