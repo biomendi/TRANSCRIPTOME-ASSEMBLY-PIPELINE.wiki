@@ -110,4 +110,4 @@ As a result, you get an annotation report that contains information of your tran
 
 ***
 
-(*) The boilerplate Trinotate.sqlite database downloaded above is specific to each software release. The link above will retrieve the sqlite database that is compatible with this current software version (Trinotate v3).
+(*) The boilerplate Trinotate.sqlite database downloaded above is specific to each software release. The link above will retrieve the sqlite database that is compatible with the current software version (Trinotate v3).
