@@ -6,7 +6,7 @@ On the one hand, you may have noticed that the later cycles of the sequencing pr
 
 **Solve both problems (quality trimming and adapter removal) using [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic).**
 
-First, I make Trimmomatic available by using the ‘module load’ command. If Trimmomatic is not installed in your machine, you must [download it](http://www.usadellab.org/cms/?page=trimmomatic) and install it on your own.  
+First, make Trimmomatic available by using the ‘module load’ command. If Trimmomatic is not installed in your machine, you must [download it](http://www.usadellab.org/cms/?page=trimmomatic) and install it on your own.  
 
     module load bioinfo-tools
     module load trimmomatic/0.32
