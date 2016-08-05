@@ -19,9 +19,11 @@ This creates a 'bowtie_out/' subdirectory that contains a file named:
     
     bowtie_out.nameSorted.bam 
 
-Finally, to get alignment statistics, just run the following:
+To get alignment statistics, just run the following:
 
     $TRINITY_HOME/util/SAM_nameSorted_to_uniq_count_stats.pl \
        bowtie_out/bowtie_out.nameSorted.bam
 
-Your transcriptome assembly should have at least ~70% of the reads mapped as 'proper pairs'. If this is not the case, deeper sequencing is needed. 
+This will tell you how many reads are actually mapped back to your assembly. Your transcriptome assembly should have at least ~70% of the reads mapped as 'proper pairs'. If this is not the case, deeper sequencing is needed. 
+
+Easy right? Next step: [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation)
