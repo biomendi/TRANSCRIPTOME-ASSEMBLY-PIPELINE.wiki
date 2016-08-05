@@ -46,7 +46,7 @@ END OF THIS SECTION
 
 Now check the overall quality of your assembly: Mapping reads back to assembly   
 
-Easy right? Next step: [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation)
+Easy right? Next step: [Assembly validation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Assembly-validation/_edit)
 
 ***
 (*) Running a typical Trinity job requires ~1 hour and ~1G RAM per ~1 million PE reads.
