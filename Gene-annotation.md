@@ -102,7 +102,7 @@ As a result, you get an annotation report that contains information of your tran
 
 ....................................
 
-###THE END - Thanks for reading this Quick Guide to Assemble de-Novo Assemblies
+###THE END - Thanks for reading this!
 
 ....................................
 
