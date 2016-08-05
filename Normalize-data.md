@@ -23,8 +23,8 @@ However, for convenience you go to the folder where your trimmed reads are:
 
 Now you can run normalization like so: 
 
-    /sw/apps/bioinfo/trinity/2.1.0/milou/util/insilico_read_normalization.pl --seqType fq --JM 100G --max_cov 50\ 
-    --left brain_left_P_qtrim.fq --right brain_right_P_qtrim.fq --pairs_together --PARALLEL_STATS --CPU 16\ 
+    /sw/apps/bioinfo/trinity/2.1.0/milou/util/insilico_read_normalization.pl --seqType fq --JM 100G --max_cov 50 \
+    --left brain_left_P_qtrim.fq --right brain_right_P_qtrim.fq --pairs_together --PARALLEL_STATS --CPU 16 \
     --output /home/smontero/results/normalized_data
 
 The parameters used for In Silico Normalization are defined as follows:
