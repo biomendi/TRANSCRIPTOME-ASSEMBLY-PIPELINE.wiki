@@ -29,6 +29,8 @@ This is a pipeline that you can use to pre-process, reconstruct and analyze de-n
 
 10. [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation) (**Trinotate**)
 
+***
+
 ### Citation
 
 Montero-Mendieta, S. (2016): _Quick guide to build de-novo assemblies_. Available at: https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki
