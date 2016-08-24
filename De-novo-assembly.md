@@ -44,7 +44,7 @@ END OF THIS SECTION
 
 .................................... 
 
-Easy right? Next step: [Assembly validation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Assembly-validation/_edit)
+Easy right? Next step: [Assembly validation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Assembly-validation/)
 
 ***
 (*) Running a typical Trinity job requires ~1 hour and ~1G RAM per ~1 million PE reads.
