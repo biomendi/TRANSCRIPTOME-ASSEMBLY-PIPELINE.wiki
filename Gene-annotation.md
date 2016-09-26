@@ -89,6 +89,11 @@ As you can see, I am not using 'RNAMMER' software in this annotation pipeline. T
     CMD={__RNAMMER_TRANS_PROG__} --transcriptome {__TRANSCRIPTS_FASTA__} --path_to_rnammer {__RNAMMER__} 
     # generates file: {__TRANSCRIPTS_FASTA__}.rnammer.gff
 
+    [TRINOTATE_LOAD_RNAMMER]
+    RANK=1500
+    RUN=F
+    CMD={__TRINOTATE_HOME__}/Trinotate  {__TRINOTATE_SQLITE__} LOAD_rnammer {__TRANSCRIPTS_FASTA__}.rnammer.gff
+
 ### How to run Trinotate?
 
 Now that you have everything you need, you can automatically annotate your transcripts like so:
