@@ -1,1 +1,1 @@
-This page is maintained by [Santiago Montero-Mendieta](https://sites.google.com/site/santiagomonteromendieta/home)
+This page is maintained by [Santiago Montero-Mendieta](http://santiagomonteromendieta.weebly.com/)
