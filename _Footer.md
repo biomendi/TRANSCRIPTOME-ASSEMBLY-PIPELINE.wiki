@@ -1,1 +1,1 @@
-This practical guide is maintained by [Santiago Montero-Mendieta](http://santiagomonteromendieta.weebly.com/) © 2017 Do not copy
+This practical guide is maintained by [Santiago Montero-Mendieta](http://santiagomonteromendieta.weebly.com/)
