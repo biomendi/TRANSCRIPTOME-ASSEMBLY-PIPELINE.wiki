@@ -33,5 +33,5 @@ This is a pipeline that you can use to pre-process, reconstruct and analyze de-n
 
 ### Citation
 
-Montero-Mendieta S et al. (2017): _Practical guide to build de-novo transcriptome assemblies for non-model organisms_. Available at: https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki
+Montero-Mendieta et al. (2017): _Practical guide to build de-novo transcriptome assemblies for non-model organisms_. Available at: https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki
          
