@@ -1,4 +1,4 @@
-## **Practical guide to build de-novo transcriptome assemblies for non-model organisms**
+## **PRACTICAL GUIDE TO BUILD DE-NOVO TRANSCRIPTOME ASSEMBLIES FOR NON-MODEL ORGANISMS**
 
 ![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/assembly.png)
 ![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/uppmax-1.png)
