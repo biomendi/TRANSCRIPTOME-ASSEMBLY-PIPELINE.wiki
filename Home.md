@@ -25,6 +25,8 @@ This is a straightforward guide to help inexperienced users with pre-processing,
 
 8. Functional annotation using TRINOTATE
 
+![](https://ae90bc45-a-62cb3a1a-s-sites.googlegroups.com/site/santiagomonteromendieta/icons/RNA-seq%20data%20analysis%20GOOD%20copy.png?attachauth=ANoY7cpGmY7fe6PtFZz2P5skC99rtSH_C3b4stcGoJvDKP01xj7PeeDHdI_eFI-ZkeaEod-5TWmPMIxVdlB8vITO-iq6OlkTB9TVbB5Lm70KzURzEphB_PRWYASJLvhab_bZh8xKnN2K1VDk-BDpT0CeAfcDerbIF9-pvQvJoZ-y9HbMxgU9MJjgiY4gmGbg23QbbAWM0zUJeKsmVWAm7wRZxylPYo0NKdN6GSA_TqGp5SoqGUM1qcMg33K_7n8oO0dKHmm-_N_8MX7YfLzvyryt1Qm4rhHW8w%3D%3D&attredirects=0)
+
 ***
 
 ### Citation
