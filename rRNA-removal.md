@@ -1,32 +1,17 @@
-* Software needed: [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/)
+To maximize the quality of the reads, it is important to remove as much ribosomal RNA (rRNA) as possible. Wet-lab protocols to extract mRNA usually include a rRNA removal step. Even so, this step is not fully sensitive and rRNA carryover can occur. So, we recommend to do an additional rRNA filtering. We filtered our raw FASTQ reads against the 8 default rRNA databases using SORTMERNA-v2.1 (Kopylova et al. 2012) to remove possible ribosomal RNA (rRNA) contamination.
 
-On transcriptomics analysis, to maximize the quality of your reads, it is important to remove as much ribosomal RNA (rRNA) as possible. Laboratory protocols to extract mRNA must include a rRNA removal step. Even so, this step is not fully sensitive and rRNA carryover can occur. So it is likely that rRNA must be filtered. 
+First, we indexed the rRNA databases:
 
-**Filter out the rRNA in FASTQ files using [SortMeRNA](http://bioinfo.lifl.fr/RNA/sortmerna/) :**
+    /path_to_sortmerna/indexdb_rna \
+    --ref /path_to_sortmerna/rRNA_databases/silva-bac-16s-id90.fasta,/path_to_sortmerna/index/silva-bac-16s-db:\
+    /path_to_sortmerna/rRNA_databases/silva-bac-23s-id98.fasta,/path_to_sortmerna/index/silva-bac-23s-db:\
+    /path_to_sortmerna/rRNA_databases/silva-arc-16s-id95.fasta,/path_to_sortmerna/index/silva-arc-16s-db:\
+    /path_to_sortmerna/rRNA_databases/silva-arc-23s-id98.fasta,/path_to_sortmerna/index/silva-arc-23s-db:\
+    /path_to_sortmerna/rRNA_databases/silva-euk-18s-id95.fasta,/path_to_sortmerna/index/silva-euk-18s-db:\
+    /path_to_sortmerna/rRNA_databases/silva-euk-28s-id98.fasta,/path_to_sortmerna/index/silva-euk-28s:\
+    /path_to_sortmerna/rRNA_databases/rfam-5s-database-id98.fasta,/path_to_sortmerna/index/rfam-5s-db:\
+    /path_to_sortmerna/rRNA_databases/rfam-5.8s-database-id98.fasta,/path_to_sortmerna/index/rfam-5.8s-db
 
-As this program is not installed on UPPMAX, I downloaded it and installed it myself. I will create a new folder to store all programs that are not on UPPMAX:
-
-    mkdir /home/smontero/src
-
-Please follow the [SortMeRNA manual](http://bioinfo.lifl.fr/RNA/sortmerna/code/SortMeRNA-user-manual-v2.1.pdf) to install this program on your own machine.
-
-Once you got it, create a new folder to store your results: 
-
-    mkdir /home/smontero/results/SortMeRNA
-    cd /home/smontero/results/SortMeRNA
-
-### How to run SortMeRNA?
-
-First, index the 8 rRNA databases using 'indexdb_rna' (*)
-
-    indexdb_rna --ref /home/smontero/src/sortmerna/rRNA_databases/silva-bac-16s-id90.fasta,/home/smontero/src/sortmerna/index/silva-bac-16s-db:\
-    /home/smontero/src/sortmerna/rRNA_databases/silva-bac-23s-id98.fasta,/home/smontero/src/sortmerna/index/silva-bac-23s-db:\
-    /home/smontero/src/sortmerna/rRNA_databases/silva-arc-16s-id95.fasta,/home/smontero/src/sortmerna/index/silva-arc-16s-db:\
-    /home/smontero/src/sortmerna/rRNA_databases/silva-arc-23s-id98.fasta,/home/smontero/src/sortmerna/index/silva-arc-23s-db:\
-    /home/smontero/src/sortmerna/rRNA_databases/silva-euk-18s-id95.fasta,/home/smontero/src/sortmerna/index/silva-euk-18s-db:\
-    /home/smontero/src/sortmerna/rRNA_databases/silva-euk-28s-id98.fasta,/home/smontero/src/sortmerna/index/silva-euk-28s:\
-    /home/smontero/src/sortmerna/rRNA_databases/rfam-5s-database-id98.fasta,/home/smontero/src/sortmerna/index/rfam-5s-db:\
-    /home/smontero/src/sortmerna/rRNA_databases/rfam-5.8s-database-id98.fasta,/home/smontero/src/sortmerna/index/rfam-5.8s-db
 
 Then, decompress and merge your reads:
 
