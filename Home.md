@@ -3,31 +3,25 @@
 ![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/assembly.png)
 ![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/uppmax-1.png)
 
-This is a pipeline that you can use to pre-process, reconstruct and analyze de-novo transcriptome assemblies using RNA-Seq data. Please consider adapting file names and paths for your own use. For any inquiry, please contact me: santiago.montero@ebd.csic.es
+This is a straightforward guide to help inexperienced users with pre-processing, assembling and functionally annotating a _de-novo_ transcriptome from RNA-seq data of non-model organisms. Please consider adapting file names and paths for your own use. For any inquiry, please contact me: santiago.montero@ebd.csic.es
 
 ### Pipeline Overview
 
-1. [Get your RNA-Seq data](https://github.com/biomendi/Pipeline/wiki/Get-your-RNA-Seq-Data)
+1. Software and data required
 
-2. [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control) (**FastQC**)
+2. Quality control using FASTQC
 
-3. [rRNA removal](https://github.com/biomendi/Pipeline/wiki/rRNA-removal) (**SortMeRNA**)
+3. Ribosomal RNA removal using SORTMERNA
 
-4. [Quality trimming & adapter removal](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Quality-trimming-&-adapter-removal) (**Trimmomatic**)
+4. Quality trimming and adapter removal using TRIMMOMATIC
 
-5. [Quality control](https://github.com/biomendi/Pipeline/wiki/Quality-control) (**FastQC**) (again)
+5. Normalization using TRINITY
 
-6. [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (**Trinity**)
+6. De-novo transcriptome assembly using TRINITY
 
-7. [Merge data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Merge-data) (_only when you have multiple tissues per sample, if not, go to step 9_)
+7. Assembly validation
 
-8. [Normalize data](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Normalize-data) (**Trinity**) (again)
-
-9. [De-novo assembly](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/De-novo-assembly) (**Trinity**)
-
-    * [Assembly validation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Assembly-validation) (**Trinity**)
-
-10. [Gene annotation](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/wiki/Gene-annotation) (**Trinotate**)
+8. Functional annotation using TRINOTATE
 
 ***
 
