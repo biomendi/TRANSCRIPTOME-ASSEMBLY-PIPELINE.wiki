@@ -1,7 +1,7 @@
 ## **PRACTICAL GUIDE TO BUILD DE-NOVO TRANSCRIPTOME ASSEMBLIES FOR NON-MODEL ORGANISMS**
 
-![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/assembly.png)
-![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/uppmax-1.png)
+![](https://drive.google.com/open?id=0Byj4QxCozsSgd1ZEVXhwVU5QQjQ)
+![](https://drive.google.com/open?id=0Byj4QxCozsSgRFo2NWhwMmh3U00)
 
 [March 2017: This guide is in construction, no warranties]
 
