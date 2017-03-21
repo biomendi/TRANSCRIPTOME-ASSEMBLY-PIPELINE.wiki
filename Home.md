@@ -3,7 +3,7 @@
 ![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/assembly.png)
 ![](https://github.com/biomendi/QUICK-GUIDE-TO-BUILD-DE-NOVO-ASSEMBLIES/blob/master/uppmax-1.png)
 
-This guide is in construction, no warranties 
+[March 2017: This guide is in construction, no warranties]
 
 This is a straightforward guide to help inexperienced users with pre-processing, assembling and functionally annotating a _de-novo_ transcriptome from RNA-seq data of non-model organisms. Please consider adapting file names and paths for your own use. For any inquiry, please contact me: santiago.montero@ebd.csic.es
 
