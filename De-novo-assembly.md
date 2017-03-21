@@ -26,6 +26,3 @@ As a result, we obtained a FASTA file containing the assembled transcripts:
 ..................................................................................................................................................
 
 Next step:
-
-***
-(*) Running a typical Trinity job requires ~1 hour and ~1G RAM per ~1 million PE reads.
