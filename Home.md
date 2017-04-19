@@ -7,7 +7,7 @@
 
 This is a straightforward guide to help inexperienced users with pre-processing, assembling and functionally annotating a _de-novo_ transcriptome from RNA-seq data of non-model organisms. In order to successfully run all the steps, we recommend to use a linux computer with at least 8 cores. Please consider adapting file names and paths for your own use. For any inquiry, please contact: santiago.montero@ebd.csic.es
 
-### Pipeline Overview
+### Guide Overview
 
 [1. Software and data required](https://github.com/biomendi/PRACTICAL-GUIDE-TO-BUILD-DE-NOVO-TRANSCRIPTOME-ASSEMBLIES-FOR-NON-MODEL-ORGANISMS/wiki/1.-Software-and-data-required)
 
