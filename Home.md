@@ -25,7 +25,7 @@ This is a simple workflow to assist the inexperienced user with pre-processing, 
 
 [8. Functional annotation using TRINOTATE](https://github.com/biomendi/PRACTICAL-GUIDE-TO-BUILD-DE-NOVO-TRANSCRIPTOME-ASSEMBLIES-FOR-NON-MODEL-ORGANISMS/wiki/8.-Functional-annotation-using-TRINOTATE)
 
-![](https://ae90bc45-a-62cb3a1a-s-sites.googlegroups.com/site/santiagomonteromendieta/icons/RNA-seq%20data%20analysis%20GOOD%20copy.png?attachauth=ANoY7cpGmY7fe6PtFZz2P5skC99rtSH_C3b4stcGoJvDKP01xj7PeeDHdI_eFI-ZkeaEod-5TWmPMIxVdlB8vITO-iq6OlkTB9TVbB5Lm70KzURzEphB_PRWYASJLvhab_bZh8xKnN2K1VDk-BDpT0CeAfcDerbIF9-pvQvJoZ-y9HbMxgU9MJjgiY4gmGbg23QbbAWM0zUJeKsmVWAm7wRZxylPYo0NKdN6GSA_TqGp5SoqGUM1qcMg33K_7n8oO0dKHmm-_N_8MX7YfLzvyryt1Qm4rhHW8w%3D%3D&attredirects=0)
+![](https://ae90bc45-a-62cb3a1a-s-sites.googlegroups.com/site/santiagomonteromendieta/icons/RNA-seq%20data%20analysis%20GOOD%20copy%203.png?attachauth=ANoY7cokkHpTEfoAXKDr35kdX8wiSTfuhabC4JKSyDrY5opgXAnm3d3oWgOD74Qr2Gi8quufE-patr8o6ePAlwb8e-1NAn1BCfbQ8VhV7mphwcCJkM89ladcFwNNe5e9aXN3nzXdbW6-R_FvPgPx5Wd5Tzrvb36GYyjH3H2wrm5ANmmQxI6PX8nKG_H_8fOwJ2ApW2cSQVampQG3kxl776AgKaByIU1U7NfwAd1WgbZMqs-eujrXy_m8tuLQylQjUsKx09HSpvUjxG105RD9NrZqe9oF5VGOjQ%3D%3D&attredirects=0)
 
 ***
 
