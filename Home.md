@@ -3,7 +3,6 @@
 ![](https://ae90bc45-a-62cb3a1a-s-sites.googlegroups.com/site/santiagomonteromendieta/icons/assembly.png?attachauth=ANoY7cqgjOFuL5e_DaT-ooqjCCRiawLlUeqwrQQ3u_iSHX5NficpAO8kmjmjDtS2O2dRZbMRBwvbxai1nOGoZ2jtkm3dOYDJCevXpEu7c98sdZEJFNA9gOUUKWDjGp5rJ5rvT6olsePXOkceIEfC0ZDup3bZHHr3DsRxB02_ZyQ8NPRvDkcXt2EvqDo3CcGZe6Nm8c0vuN0Y33T4BWTB9iYWsfOYF_pEwzWz-KPmOIMnyMqavOtfNnU%3D&attredirects=0)
 ![](https://ae90bc45-a-62cb3a1a-s-sites.googlegroups.com/site/santiagomonteromendieta/icons/uppmax-1.png?attachauth=ANoY7couV3H6VaFdN-vBIhIHhyGIlOKwPb65LBhLEfrTOWVo0H3AeEaIVd1hA9QgxRKK4AAm7mUNfM9fWJSjiUAUTNcWtvMeX33MgbzEFtwo4cyeUBW8erGtgf5rTFfzPInNsiz5grhmnz1LDAZApP6IGOLT9jwK5R6xaArjr9-cKaluK4d6jVtK-PmUF0pe5xn1qspOcdhZQLfW3BEmxUEQrv-2v-X7_KX4p9YdsoLLLdkLGQF_eEQ%3D&attredirects=0)
 
-[March 2017: This guide is in construction, no warranties]
 
 This is a simple workflow to assist the inexperienced user with pre-processing, assembling and functionally annotating a _de-novo_ transcriptome from RNA-seq data of non-model organisms. In order to successfully run all the steps, we recommend to use a linux computer with at least 8 cores. Please consider adapting file names and paths for your own use. For any inquiry, please contact: santiago.montero@ebd.csic.es
 
