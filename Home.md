@@ -30,5 +30,5 @@ This is a simple workflow to assist the inexperienced user with pre-processing, 
 
 ### Citation
 
-Montero-Mendieta et al. (2017): _Practical guide to build de-novo transcriptome assemblies for non-model organisms_. Available at: https://github.com/biomendi/PRACTICAL-GUIDE-TO-BUILD-DE-NOVO-TRANSCRIPTOME-ASSEMBLIES-FOR-NON-MODEL-ORGANISMS/wiki
+Montero-Mendieta et al. (2017): comming soon
          
