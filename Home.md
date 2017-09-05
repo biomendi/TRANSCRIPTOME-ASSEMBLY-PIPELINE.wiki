@@ -30,4 +30,4 @@ This is a simple workflow to assist the inexperienced user with pre-processing, 
 
 ### Citation
 
-Montero-Mendieta S, Grabherr M, Lantz H, De la Riva I, Leonard JA, Webster MT, Vilà C. (2017) First de-novo transcriptome assembly of a South American frog, Oreobates cruralis, enables population genomic studies of Neotropical amphibians. PeerJ Preprints 5:e2980v1 https://doi.org/10.7287/peerj.preprints.2980v1         
+Montero-Mendieta S, Grabherr M, Lantz H, De la Riva I, Leonard JA, Webster MT, Vilà C. (2017) A practical guide to build de-novo assemblies for single tissues of non-model organisms: the example of a Neotropical frog. PeerJ 5:e3702 https://doi.org/10.7717/peerj.3702        
